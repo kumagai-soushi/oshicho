@@ -1,0 +1,43 @@
+# Supabase 無料プランの自動一時停止（7日間アクセスなし）を防ぐため、
+# 毎日1回 oshi_ping() を呼ぶ。手動実行は Actions タブの「Run workflow」から。
+name: Supabase keepalive
+
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 毎日 06:17 JST（UTC 21:17）。毎時0分は混むのでずらしている
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call oshi_ping
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_PUBLISHABLE_KEY" ]; then
+            echo "::error::Secrets SUPABASE_URL / SUPABASE_PUBLISHABLE_KEY が設定されていません"
+            exit 1
+          fi
+
+          status=$(curl -sS -o response.txt -w '%{http_code}' \
+            --retry 3 --retry-delay 10 --retry-all-errors --max-time 30 \
+            -X POST "${SUPABASE_URL%/}/rest/v1/rpc/oshi_ping" \
+            -H "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+            -H "Content-Type: application/json" \
+            -d '{}')
+
+          echo "HTTP $status"
+          if [ "$status" -ge 200 ] && [ "$status" -lt 300 ]; then
+            echo "OK: oshi_ping 成功（$(date -u '+%Y-%m-%d %H:%M UTC')）" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::error::oshi_ping 失敗 (HTTP $status)"
+            cat response.txt
+            echo "NG: oshi_ping 失敗 (HTTP $status)" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
