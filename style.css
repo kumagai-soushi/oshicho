@@ -81,3 +81,47 @@ textarea{min-height:84px;resize:vertical}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30;max-width:calc(100vw - 32px)}
 .toast.show{opacity:1}
 @media(prefers-reduced-motion:no-preference){.big{animation:sway 1.2s ease-out}@keyframes sway{0%{transform:rotate(-2deg)}50%{transform:rotate(1deg)}100%{transform:none}}}
+
+/* ---- トレンドタブ：品書きの短冊と同じトーンで、ティアは提灯色の札 ---- */
+.tsum{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:4px 0 8px;font-size:14px}
+.tsum-me{overflow-wrap:anywhere}
+.tsum-h{color:var(--mut);margin-top:8px;font-size:13px}
+.tsum-top{margin:4px 0 0;padding-left:1.4em}
+.tsum-top li{display:flex;gap:8px;align-items:baseline}
+.tsum-top li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tsum-top small{color:var(--mut)}
+.tsec{margin-top:26px}
+.tsec h3{font:400 17px/1.35 "Dela Gothic One";margin:0;padding-left:10px;border-left:4px solid var(--red)}
+.tsrc{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mut);margin:4px 0 2px}
+.tsrc a{color:inherit}
+.tsec .hint{margin:2px 0 10px}
+.empty.sm{padding:12px;font-size:14px}
+
+.tier{border:2px solid var(--ink);border-radius:4px;overflow:hidden;background:var(--bg)}
+.trow{display:flex;border-top:1px solid var(--line)}
+.trow:first-child{border-top:0}
+.tlab{flex:none;width:46px;display:flex;align-items:center;justify-content:center;font:400 18px "Dela Gothic One";color:#141821}
+.t-SS{background:#e0352b;color:#fff}.t-S{background:#f08a24}.t-A{background:#f5c842}.t-B{background:#b9bec9}.t-C{background:#dfe2e8}
+.tchips{flex:1;display:flex;flex-wrap:wrap;gap:6px;padding:8px}
+.tchip{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:6px 10px;min-height:36px;font-size:14px;line-height:1.35;text-align:left;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tchip b,.seen b{display:inline-block;min-width:1.4em;margin-left:6px;font-size:12px;background:var(--red);color:#fff;border-radius:999px;padding:0 6px;text-align:center}
+.seen b:empty{display:none}
+.tchip.me{border-color:var(--ink);font-weight:700}
+.tchip.me::before{content:"✓ ";color:var(--red)}
+.tchip.open{background:var(--ink);color:var(--bg)}
+.tdetail{border-top:1px dashed var(--line);padding:12px 14px;background:var(--paper)}
+.tdetail .ttl{font-size:16px}
+.tdetail .acts{margin-top:8px}
+
+.rank{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rank li{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;border-bottom:1px solid var(--line)}
+.rank li .tdetail{flex-basis:100%;margin-bottom:8px;border-radius:10px;border:1px dashed var(--line)}
+.rbody{flex:1;display:flex;gap:10px;align-items:baseline;background:none;border:0;padding:9px 0;text-align:left;cursor:pointer;min-height:44px}
+.rno{flex:none;width:1.6em;text-align:right;font:400 17px "Dela Gothic One";color:var(--red)}
+.rtx{display:flex;flex-direction:column}
+.rt{font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.rm{font-size:12px;color:var(--mut)}
+.rank li.me .rt::before{content:"✓ ";color:var(--red)}
+.seen{flex:none;min-height:36px}
+.seen.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tchip:focus-visible,.rbody:focus-visible{outline:3px solid var(--red);outline-offset:2px}

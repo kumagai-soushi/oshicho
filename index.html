@@ -26,7 +26,7 @@
 <main class="wrap">
   <nav class="tabs" role="tablist">
     <button class="tab on" role="tab" aria-selected="true" data-tab="oshi">推し帳</button>
-    <button class="tab" role="tab" aria-selected="false" data-tab="shun">旬ネタ<small>準備中</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="trend">トレンド</button>
   </nav>
 
   <div id="p-oshi">
@@ -38,9 +38,12 @@
     </section>
   </div>
 
-  <div id="p-shun" hidden>
-    <section class="hw"><h2>旬ネタ</h2>
-      <div class="empty">準備中です。今クールのアニメや話題作をここに並べる予定です。</div>
+  <div id="p-trend" hidden>
+    <section class="hw"><h2 id="tr-head">トレンド</h2>
+      <div class="bar" id="tr-cats"></div>
+      <div class="bar" id="tr-sorts" hidden></div>
+      <div id="tr-sum"></div>
+      <div id="tr-body"><div class="empty">読み込み中…</div></div>
     </section>
   </div>
 </main>

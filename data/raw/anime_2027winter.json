@@ -1,0 +1,3975 @@
+{
+ "season": "WINTER",
+ "year": 2027,
+ "fetched": "2026-12-17",
+ "media": [
+  {
+   "id": 177704,
+   "title": {
+    "native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+    "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+    "english": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 49715,
+   "favourites": 684,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "A-1 Pictures"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/177704",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://mashle.pw/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/mashle_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/MashleAnimeENG",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://mashleanime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GDKHZEP8W/mashle-magic-and-muscles",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/mashle_pr_official/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@mashle_official",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 189323,
+   "title": {
+    "native": "シャングリラ・フロンティア 3rd season",
+    "romaji": "Shangri-La Frontier 3rd Season",
+    "english": "Shangri-La Frontier Season 3"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 45037,
+   "favourites": 762,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "C2C"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/189323",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/ShanFro_Comic",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://anime.shangrilafrontier.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@shanfro.official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@TV-kt7jx",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G79H23Z8P/shangri-la-frontier",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 186822,
+   "title": {
+    "native": "気になってる人が男じゃなかった",
+    "romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+    "english": "The Guy She Was Interested In Wasn't a Guy At All"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 43884,
+   "favourites": 762,
+   "source": "MANGA",
+   "genres": [
+    "Music",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "CloverWorks"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/186822",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kinioto_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kinioto-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://crunchyroll.com",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/kinioto_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kinioto-anime.com/en/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 204363,
+   "title": {
+    "native": "SAKAMOTO DAYS 第2期",
+    "romaji": "SAKAMOTO DAYS 2nd Season",
+    "english": "SAKAMOTO DAYS Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 34967,
+   "favourites": 374,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 19
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "TMS Entertainment"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/204363",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://sakamotodays.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/SAKAMOTODAYS_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81663325",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@sakamotodays_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://sakamotodays.jp/en/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 171630,
+   "title": {
+    "native": "THE ONE PIECE",
+    "romaji": "THE ONE PIECE",
+    "english": "THE ONE PIECE"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 7,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 34561,
+   "favourites": 583,
+   "source": "MANGA",
+   "genres": [
+    "Adventure"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 2,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "WIT STUDIO"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/171630",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/theop_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81594317",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://the-one-piece.net/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 169579,
+   "title": {
+    "native": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
+    "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 34020,
+   "favourites": 439,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 13
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SILVER LINK."
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/169579",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/ansatsu_kizoku",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://ansatsu-kizoku.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GMEHME55K/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 197620,
+   "title": {
+    "native": "SEKIRO: NO DEFEAT",
+    "romaji": "SEKIRO: NO DEFEAT",
+    "english": "Sekiro: No Defeat"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 8,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 25355,
+   "favourites": 209,
+   "source": "VIDEO_GAME",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": null
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Qzil.la"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/197620",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/sekiro_nd_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://sekiro-anime.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00365595",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 204747,
+   "title": {
+    "native": "ワンパンマン 第3期第2クール",
+    "romaji": "One Punch Man 3 Part 2",
+    "english": "One Punch Man Season 3 Part 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 21388,
+   "favourites": 209,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/204747",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://onepunchman-anime.net/",
+     "type": "INFO"
+    },
+    {
+     "site": "Facebook",
+     "url": "https://www.facebook.com/profile.php?id=61568942810803&mibextid=LQQJ4d",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/opm_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/opm_anime/",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 181951,
+   "title": {
+    "native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
+    "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 19707,
+   "favourites": 210,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 14
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Passione"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/181951",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/Spicy_Wolf_Prj",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://spice-and-wolf.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 202564,
+   "title": {
+    "native": "描くなるうえは",
+    "romaji": "Kakunaru Ue wa",
+    "english": "Now That We Draw"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 18235,
+   "favourites": 202,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "ROLL2"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/202564",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kakunaru_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kakunaru-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@kakunaru_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378093",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213752,
+   "title": {
+    "native": "マリッジトキシン 第2期",
+    "romaji": "MARRIAGETOXIN 2nd Season",
+    "english": "MARRIAGETOXIN Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 18142,
+   "favourites": 161,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "bones film"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213752",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/marritoxi_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.marriagetoxin-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@marritoxi_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/marriagetoxin_en",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371857/marriagetoxin",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 204579,
+   "title": {
+    "native": "地雷なんですか？地原さん",
+    "romaji": "Jirai nan desu ka? Chihara-san",
+    "english": "Are You a Jirai Girl, Chihara-san?"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 15930,
+   "favourites": 167,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SynergySP"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/204579",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://chiharasan-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/chihara_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@chihara_anime_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209980,
+   "title": {
+    "native": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+    "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+    "english": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 15179,
+   "favourites": 216,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 13
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Millepensee"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209980",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.iseleve.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/iseleve_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GEXH3W49E/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 217070,
+   "title": {
+    "native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+    "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 13242,
+   "favourites": 130,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Doga Kobo"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217070",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://futsutsuka.net/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/futsutsuka_PR/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@futsutsuka_PR_official",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 216624,
+   "title": {
+    "native": "死して生きるSSS級ハンター",
+    "romaji": "Shishite Ikiru SSS-kyuu Hunter",
+    "english": "SSS-Class Revival Hunter"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 12244,
+   "favourites": 160,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "STUDIO fu"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/216624",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://sss-revival.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@ssshunter_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/SSShunter_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 188892,
+   "title": {
+    "native": "黒岩メダカに私の可愛いが通じない 第2期",
+    "romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 11374,
+   "favourites": 136,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SynergySP"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/188892",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/monaxmedaka/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://monaxmedaka.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 196333,
+   "title": {
+    "native": "ひらやすみ",
+    "romaji": "Hirayasumi",
+    "english": "Hirayasumi"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 10794,
+   "favourites": 66,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Production +h"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/196333",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/hirayasumi0426",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://hirayasumi-anime.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/hirayasumi_anime/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@hirayasumi_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com//title/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 186741,
+   "title": {
+    "native": "姫騎士様のヒモ",
+    "romaji": "Himekishi-sama no Himo",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 10530,
+   "favourites": 103,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "BLADE"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/186741",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/himehimo0410",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://himehimo.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385540",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206874,
+   "title": {
+    "native": "诡秘之主 无面人篇​",
+    "romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+    "english": null
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 9653,
+   "favourites": 148,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": null
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "B.CMAY PICTURES"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206874",
+   "externalLinks": [
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/6340649546",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/LOM_officialEN",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200y6ccbgb.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GEXH3W2EZ",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 208766,
+   "title": {
+    "native": "ブレス",
+    "romaji": "Bless",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 9292,
+   "favourites": 56,
+   "source": "MANGA",
+   "genres": [
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "A-1 Pictures"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/208766",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://bless-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/bless_anime/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00393632",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213360,
+   "title": {
+    "native": "あかね噺 第2期",
+    "romaji": "Akane-banashi 2nd Season",
+    "english": "Akane-banashi Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 8818,
+   "favourites": 47,
+   "source": "MANGA",
+   "genres": [
+    "Drama"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "ZEXCS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213360",
+   "externalLinks": [
+    {
+     "site": "Facebook",
+     "url": "https://facebook.com/akanebanashi.en",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://akane-banashi.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/akanebanashi_en",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@akanebanashi_en",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/akanebanashi_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@akane-banashi_global",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/akanebanashi_en",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/82701514",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JiCtTdD2GRMvAmM6RXA2uhH",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 183960,
+   "title": {
+    "native": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
+    "romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+    "english": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 8668,
+   "favourites": 79,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Durandal"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/183960",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/isekai_munchkin",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://isekai-munchkin.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00334356",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 205130,
+   "title": {
+    "native": "ヒストリエ",
+    "romaji": "Historié",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 8293,
+   "favourites": 40,
+   "source": "MANGA",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Psychological"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "LIDENFILMS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/205130",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/historie_off",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.historie.info/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 197619,
+   "title": {
+    "native": "結界師の一輪華",
+    "romaji": "Kekkaishi no Ichirinka",
+    "english": "Bride of the Barrier Master"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 8037,
+   "favourites": 85,
+   "source": "OTHER",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "TROYCA"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/197619",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/ichirinka_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kekkaishi-ichirinka-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/82036677",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 219548,
+   "title": {
+    "native": "スピリットサークル",
+    "romaji": "Spirit Circle",
+    "english": "Spirit Circle"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 18,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 7632,
+   "favourites": 40,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 27
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "EOTA"
+     },
+     {
+      "name": "NAGOMI"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219548",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/spiritcircle_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.spiritcircle.jp/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 200578,
+   "title": {
+    "native": "一式さんは恋を知りたい。",
+    "romaji": "Isshiki-san wa Koi wo Shiritai.",
+    "english": "Isshiki-san Wants to Know Love"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 7066,
+   "favourites": 67,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Ecchi",
+    "Mystery",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Sakura Create"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/200578",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://isshikisan-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/isshikisan_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00392340",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 207251,
+   "title": {
+    "native": "魔入りました！入間くん if Episode of 魔フィア",
+    "romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 6983,
+   "favourites": 99,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Tatsunoko Production"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/207251",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/nep_irumafia",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.nhk-character.com/chara/irumafia/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 213877,
+   "title": {
+    "native": "ムルシエラゴ",
+    "romaji": "MURCIÉLAGO",
+    "english": "MURCIÉLAGO"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 6062,
+   "favourites": 50,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Satelight"
+     },
+     {
+      "name": "Staple Entertainment"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213877",
+   "externalLinks": [
+    {
+     "site": "HIDIVE",
+     "url": "https://hidive.com",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/murcielago_anm",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://murcielago-anime.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 209661,
+   "title": {
+    "native": "雑用付与術師が自分の最強に気付くまで",
+    "romaji": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made",
+    "english": "Magical Buffs: The Support Caster is Stronger Than He Realized!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 5834,
+   "favourites": 69,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209661",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/zatsuyofuyo_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://zatsuyofuyo-pr.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://crunchyroll.com",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 189121,
+   "title": {
+    "native": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 5563,
+   "favourites": 49,
+   "source": "OTHER",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "NICHICALINE"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/189121",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/bang_dream_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://anime.bang-dream.com/mygo-avemujica/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 202503,
+   "title": {
+    "native": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+    "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 5454,
+   "favourites": 76,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 31
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Palette"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/202503",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://tenseielf.asmik-ace.co.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/tenseielf",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 210199,
+   "title": {
+    "native": "ザ・ファブル 第2期",
+    "romaji": "The Fable 2nd Season",
+    "english": "The Fable Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 5446,
+   "favourites": 76,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Tezuka Productions"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/210199",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/the_fable_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.vap.co.jp/the-fable-anime/",
+     "type": "INFO"
+    },
+    {
+     "site": "Disney Plus",
+     "url": "https://www.disneyplus.com/series/the-fable/5lo11H9f2Cg4",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213052,
+   "title": {
+    "native": "電撃デイジー",
+    "romaji": "Dengeki Daisy",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 5082,
+   "favourites": 40,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio DEEN"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213052",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/daisy_anime_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://dengeki-daisy.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00392334",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213497,
+   "title": {
+    "native": "すだちの魔王城",
+    "romaji": "Sudachi no Maoujou",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4807,
+   "favourites": 54,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "project No.9"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213497",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/sudachi_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.sudachi-anime.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 207782,
+   "title": {
+    "native": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+    "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4795,
+   "favourites": 53,
+   "source": "MANGA",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 1
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Lings"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/207782",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://odebuakujo-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/odebuakujo_pr",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 174427,
+   "title": {
+    "native": "ゾンビのあふれた世界で俺だけが襲われない",
+    "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4413,
+   "favourites": 59,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Ecchi",
+    "Supernatural",
+    "Thriller"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 2
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Acca effe"
+     },
+     {
+      "name": "FRONTIER ENGINE"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/174427",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/zom_ore",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://zom-ore.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 187303,
+   "title": {
+    "native": "ジャイアントお嬢様",
+    "romaji": "Giant Ojou-sama",
+    "english": "Giant Ojosama"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4405,
+   "favourites": 40,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 12
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Tatsunoko Production"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/187303",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/giant_ojosama",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://giant-ojosama-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 197095,
+   "title": {
+    "native": "欠けた月のメルセデス",
+    "romaji": "Kaketa Tsuki no Mercedes",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4384,
+   "favourites": 40,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Teddy"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/197095",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://mercedes-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/mercedes_anime",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 194030,
+   "title": {
+    "native": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+    "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+    "english": "Gacha Girl Corps"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4202,
+   "favourites": 43,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Zero-G"
+     },
+     {
+      "name": "Saber Works"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/194030",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://gachanime.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/gachanime_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 198728,
+   "title": {
+    "native": "風を継ぐもの",
+    "romaji": "Kaze wo Tsugumono",
+    "english": "Inherit the Winds"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 4006,
+   "favourites": 15,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Live2D Creative Studio"
+     },
+     {
+      "name": "Drive"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/198728",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kaze_tsugu",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kaze-tsugu.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206798,
+   "title": {
+    "native": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+    "romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+    "english": "My Sword Saint Master Is Too Cute to Live With!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 3953,
+   "favourites": 52,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "WolfsBane"
+     },
+     {
+      "name": "LIGHTBOX"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206798",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/shisho_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://onnashisho.deregula.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 202282,
+   "title": {
+    "native": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
+    "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 8,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 3815,
+   "favourites": 69,
+   "source": "VIDEO_GAME",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 23
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Yumeta Company"
+     },
+     {
+      "name": "Graphinica"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/202282",
+   "externalLinks": [
+    {
+     "site": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 199590,
+   "title": {
+    "native": "茉莉花官吏伝",
+    "romaji": "Matsurika Kanriden",
+    "english": "Tales of Matsurika: The Girl Who Never Forgets"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 3694,
+   "favourites": 25,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Maho Film"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199590",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/matsurika_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://matsurika-anime.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 209221,
+   "title": {
+    "native": "異世界転生騒動記",
+    "romaji": "Isekai Tensei Soudouki",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 3363,
+   "favourites": 22,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio DEEN"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209221",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.soudouki.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/soudouki_anime",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 217011,
+   "title": {
+    "native": "猫と竜 第2期",
+    "romaji": "Neko to Ryuu 2nd Season",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 3336,
+   "favourites": 25,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "OLM"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217011",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/NekoRyuu_PR/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://nekoryuu-pr.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 205430,
+   "title": {
+    "native": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+    "romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+    "english": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2883,
+   "favourites": 24,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Palette"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/205430",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://boukensha-license-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/BokenshaLicense",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 199337,
+   "title": {
+    "native": "真•侍伝 YAIBA 第二期",
+    "romaji": "Shin Samurai-den YAIBA 2",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2864,
+   "favourites": 14,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "WIT STUDIO"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199337",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/YAIBA_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.yaiba-pr.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 211258,
+   "title": {
+    "native": "アラフォー賢者の異世界生活日記",
+    "romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2509,
+   "favourites": 30,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "YANCHESTER"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/211258",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://arafo-kenja.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 214049,
+   "title": {
+    "native": "傷口と包帯",
+    "romaji": "Kizuguchi to Houtai",
+    "english": "Wound & Bandage"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2481,
+   "favourites": 22,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214049",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://houtaidoumei.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/houtaidoumei/",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 214055,
+   "title": {
+    "native": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+    "romaji": "Toratsugumi: Tsugumi Project",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2328,
+   "favourites": 26,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Akatsuki"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214055",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://toratsugumi.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/toratsugumi_PJ",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 188546,
+   "title": {
+    "native": "俺と悠兄！",
+    "romaji": "Ore to Yuu-nii!",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2298,
+   "favourites": 37,
+   "source": "MANGA",
+   "genres": [
+    "Romance",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Hibari"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/188546",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/oretoyunii",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://oretoyunii.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 214461,
+   "title": {
+    "native": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+    "romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+    "english": "Because I, the True Saint, was Banished, that Country is Done For!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2249,
+   "favourites": 21,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Tsumugi Akita Anime Lab"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214461",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/shinnoseijo",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.shinnoseijo-anime.com",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 211070,
+   "title": {
+    "native": "ペンと手錠と事実婚",
+    "romaji": "Pen to Wappa to Jijitsukon",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2205,
+   "favourites": 20,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "EMT Squared"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/211070",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://pentowappa-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/pentowappa_PR",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 185697,
+   "title": {
+    "native": "アルカナディア",
+    "romaji": "ARCANADEA",
+    "english": "ARCANADEA"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2127,
+   "favourites": 11,
+   "source": "OTHER",
+   "genres": [],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Yokohama Animation Lab"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/185697",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.arcanadea-anime.com",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/arcanadea_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@arcanadea_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209224,
+   "title": {
+    "native": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+    "romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+    "english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\""
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2126,
+   "favourites": 18,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Massket"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209224",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/dankatsu_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://dankatsu.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 207328,
+   "title": {
+    "native": "悠久の愚者アズリーの、賢者のすゝめ",
+    "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+    "english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 2120,
+   "favourites": 17,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio elle"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/207328",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/asley_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://asley-anime.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 214969,
+   "title": {
+    "native": "赤ずきん、旅の途中で死体と出会う。",
+    "romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1996,
+   "favourites": 5,
+   "source": "OTHER",
+   "genres": [
+    "Fantasy",
+    "Mystery"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "BENTEN Film"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214969",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/akazukin_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/akazukin_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://akazukin-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00393053",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 219621,
+   "title": {
+    "native": "はぐれアイドル 地獄変",
+    "romaji": "Hagure Idol: Jigoku-hen",
+    "english": "Booty Royale: Never Go Down Without a Fight!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1776,
+   "favourites": 22,
+   "source": "MANGA",
+   "genres": [
+    "Action"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Raiose"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219621",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://hagureidol.deregula.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/hagure_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "OceanVeil",
+     "url": "https://oceanveil.net/",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://hagureidol.deregula.com/en/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 210157,
+   "title": {
+    "native": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+    "romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 7,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1583,
+   "favourites": 16,
+   "source": "OTHER",
+   "genres": [
+    "Music",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Sublimation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/210157",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/hasunosora_SIC",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.lovelive-anime.jp/hasunosora/2nd/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 217433,
+   "title": {
+    "native": "メラ×デス 死神と僕の異常な恋",
+    "romaji": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1545,
+   "favourites": 24,
+   "source": null,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Qzil.la"
+     },
+     {
+      "name": "studio keel"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217433",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://anime.monster-strike.com/meradeath/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/monst_animation",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 203116,
+   "title": {
+    "native": "カリスマ",
+    "romaji": "Charisma",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1345,
+   "favourites": 18,
+   "source": "OTHER",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "PIERROT FILMS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/203116",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://anime.charisma-house.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/charisma__house",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@charisma__house",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 185699,
+   "title": {
+    "native": "ラーメン赤猫 其の二",
+    "romaji": "Ramen Aka Neko: Sono ni",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1292,
+   "favourites": 10,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "E&H Production"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/185699",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/ramenakaneko/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://ramenakaneko.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 219866,
+   "title": {
+    "native": "異世界道楽に飽きたら",
+    "romaji": "Isekai Douraku ni Akitara",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1233,
+   "favourites": 8,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Imageworks Studio"
+     },
+     {
+      "name": "Imagica Infos"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219866",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://isekai-douraku.aniplex.co.jp/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 220286,
+   "title": {
+    "native": "ファンたじっくプリキュア！",
+    "romaji": "FUNtasic Precure!",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1064,
+   "favourites": 3,
+   "source": "ORIGINAL",
+   "genres": [
+    "Mahou Shoujo"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": null,
+    "day": null
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Toei Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/220286",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.toei-anim.co.jp/tv/funtasic_precure/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 213498,
+   "title": {
+    "native": "鍋に弾丸を受けながら",
+    "romaji": "Nabe ni Dangan wo Ukenagara",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 1047,
+   "favourites": 5,
+   "source": "MANGA",
+   "genres": [
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213498",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/nabenitama",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://nabetama.asmik-ace.co.jp/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 205907,
+   "title": {
+    "native": "火旺",
+    "romaji": "Huo Wang",
+    "english": "Huo Wang"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 18,
+   "status": "RELEASING",
+   "meanScore": 77,
+   "averageScore": null,
+   "popularity": 815,
+   "favourites": 12,
+   "source": "OTHER",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "D.ROCK-ART"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/205907",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Weibo",
+     "url": "https://m.weibo.cn/u/7879143688",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 216404,
+   "title": {
+    "native": "アオハル・ワンスモア",
+    "romaji": "Aoharu Once More",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 683,
+   "favourites": 4,
+   "source": "MANGA",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": null
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Imageworks Studio"
+     },
+     {
+      "name": "Imagica Infos"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/216404",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://animationid.com/aoharuoncemore/",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@BALLOON.project",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@balloonpj",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/BALOON_project",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 217008,
+   "title": {
+    "native": "新 美味しんぼ",
+    "romaji": "Shin Oishinbo",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 494,
+   "favourites": 2,
+   "source": "MANGA",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SynergySP"
+     },
+     {
+      "name": "Vega Entertainment"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217008",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@Oishinbo",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/oishinbo_ch",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://shin-oishinbo-anime.com/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 202846,
+   "title": {
+    "native": "镇魂街 第五季",
+    "romaji": "Zhen Hun Jie 5",
+    "english": "RAKSHASA STREET 5"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 30,
+   "status": "RELEASING",
+   "meanScore": 77,
+   "averageScore": null,
+   "popularity": 330,
+   "favourites": 2,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "L² Studio"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/202846",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@艾尔平方",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/media/md281812061",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433174",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 214537,
+   "title": {
+    "native": "カードファイト!! ヴァンガード ベールリフト",
+    "romaji": "Cardfight!! Vanguard Veil Lift",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 317,
+   "favourites": 2,
+   "source": null,
+   "genres": [],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Kinema Citrus"
+     },
+     {
+      "name": "Gift-o’-Animation"
+     },
+     {
+      "name": "Studio JEMI"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214537",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/cfvanguard_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://anime.cf-vanguard.com/veillift/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 220422,
+   "title": {
+    "native": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+    "romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 297,
+   "favourites": 1,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Imagica Infos"
+     },
+     {
+      "name": "Imageworks Studio"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/220422",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://mobugao-reijo.aniplex.co.jp/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 215695,
+   "title": {
+    "native": "こまどり モフモフパレード",
+    "romaji": "Komadori Mofmof Parade",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 252,
+   "favourites": 5,
+   "source": "OTHER",
+   "genres": [
+    "Comedy"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "dwarf"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/215695",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://mofmofparade.bn-ent.net/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/mofmof_parade",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 206283,
+   "title": {
+    "native": "第一序列2",
+    "romaji": "Diyi Xulie 2",
+    "english": "The First Order 2"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 26,
+   "status": "RELEASING",
+   "meanScore": 50,
+   "averageScore": null,
+   "popularity": 179,
+   "favourites": 4,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 17
+   },
+   "studios": {
+    "nodes": []
+   },
+   "siteUrl": "https://anilist.co/anime/206283",
+   "externalLinks": [
+    {
+     "site": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/media/md281748493",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433235",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 168102,
+   "title": {
+    "native": "星门",
+    "romaji": "Xing Men",
+    "english": "Star Gate"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 127,
+   "favourites": 1,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 31
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Qiyuan Yinghua"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/168102",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 220211,
+   "title": {
+    "native": "三体短篇集: 平行之境",
+    "romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
+    "english": "Three-Body Animated Anthology: Parallel Realms"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 6,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 114,
+   "favourites": 2,
+   "source": "OTHER",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 23
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Wonder Cat Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/220211",
+   "externalLinks": [
+    {
+     "site": "Bilibili",
+     "url": "https://www.bilibili.com/zh-Hans/bangumi/play/ss358613?spm_id_from=333.337.0.0",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2455766",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 219505,
+   "title": {
+    "native": "ペロペロ★スパ～クルズ",
+    "romaji": "Pero Pero★Sparkles",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 92,
+   "favourites": 0,
+   "source": "OTHER",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Usagi.Ou"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219505",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/peroperoanime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.tv-tokyo.co.jp/anime/peroperosparkles/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 219924,
+   "title": {
+    "native": "あたしンちNEXT 3",
+    "romaji": "Atashinchi NEXT 3",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "NOT_YET_RELEASED",
+   "meanScore": null,
+   "averageScore": null,
+   "popularity": 30,
+   "favourites": 0,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2027,
+    "month": 1,
+    "day": 1
+   },
+   "studios": {
+    "nodes": []
+   },
+   "siteUrl": "https://anilist.co/anime/219924",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://atashinchi30th-anime.shin-ei-animation.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@Atashinchi",
+     "type": "STREAMING"
+    }
+   ]
+  }
+ ]
+}

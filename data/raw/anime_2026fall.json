@@ -1,0 +1,5024 @@
+{
+ "season": "FALL",
+ "year": 2026,
+ "fetched": "2026-12-17",
+ "media": [
+  {
+   "id": 195539,
+   "title": {
+    "native": "サイバーパンク: エッジランナーズ2",
+    "romaji": "Cyberpunk: Edgerunners 2",
+    "english": "Cyberpunk: Edgerunners 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 10,
+   "status": "FINISHED",
+   "meanScore": 82,
+   "averageScore": 82,
+   "popularity": 136337,
+   "favourites": 5126,
+   "source": "VIDEO_GAME",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 20
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "TRIGGER"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/195539",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/edgerunners",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.cyberpunk.net/ja/edgerunners2",
+     "type": "INFO"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81744227",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.cyberpunk.net/en/edgerunners2",
+     "type": "INFO"
+    },
+    {
+     "site": "Facebook",
+     "url": "https://www.facebook.com/edgerunners",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/edgerunners/",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 195516,
+   "title": {
+    "native": "薬屋のひとりごと 第3期",
+    "romaji": "Kusuriya no Hitorigoto 3rd Season",
+    "english": "The Apothecary Diaries Season 3"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 85,
+   "averageScore": 85,
+   "popularity": 124513,
+   "favourites": 3537,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 2
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "OLM"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/195516",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/kusuriya_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kusuriyanohitorigoto.jp/season3/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/us/title/81712068",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@kusuriya_pr",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 195604,
+   "title": {
+    "native": "ブラッククローバー 第2期",
+    "romaji": "Black Clover 2nd Season",
+    "english": "Black Clover Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 88,
+   "averageScore": 88,
+   "popularity": 121072,
+   "favourites": 4381,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Pierrot"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/195604",
+   "externalLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/bclover_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/BlackClover_EN",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "http://bclover.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432940",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/qchxviq611",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 212888,
+   "title": {
+    "native": "テムパル～アイテムの力～",
+    "romaji": "Tempal: Item no Chikara",
+    "english": "Overgeared"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "FINISHED",
+   "meanScore": 80,
+   "averageScore": 80,
+   "popularity": 92144,
+   "favourites": 2346,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 27
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/212888",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://tempal-anime.net/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384004",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/tempal_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/tempal_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@tempal_anime_official",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 205909,
+   "title": {
+    "native": "ホタルの嫁入り",
+    "romaji": "Hotaru no Yomeiri",
+    "english": "Firefly Wedding"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 77,
+   "averageScore": 77,
+   "popularity": 69341,
+   "favourites": 1630,
+   "source": "MANGA",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "david production"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/205909",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://hotaru-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/hotaru_anime_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383999",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@hotaru_anime_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/hotaru_anime_pr/",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 191656,
+   "title": {
+    "native": "生徒会にも穴はある！",
+    "romaji": "Seitokai ni mo Ana wa Aru!",
+    "english": "Even the Student Council Has Its Holes!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 75,
+   "averageScore": 75,
+   "popularity": 65728,
+   "favourites": 1287,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Passione"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/191656",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://nama-anaru.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/nama_anaru",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@nama_anaru",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://aniplexusa.com/studentholes/",
+     "type": "INFO"
+    },
+    {
+     "site": "OceanVeil",
+     "url": "https://oceanveil.net/anime_titles/542",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433041",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/28ki6pjn6a1",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/councilhasholes",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 207329,
+   "title": {
+    "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+    "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 73,
+   "averageScore": 73,
+   "popularity": 63353,
+   "favourites": 1031,
+   "source": "MANGA",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "P.A.WORKS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/207329",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/chi_fuyo",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@chi_fuyo_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384016/",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/en",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432178",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 159042,
+   "title": {
+    "native": "転生したら剣でした 第2期",
+    "romaji": "Tensei Shitara Ken Deshita 2nd Season",
+    "english": "Reincarnated as a Sword Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "FINISHED",
+   "meanScore": 76,
+   "averageScore": 75,
+   "popularity": 60696,
+   "favourites": 1109,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 1
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "C2C"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/159042",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/tenken_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://tenken-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39506",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/1v4ebkyoz21",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432099",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213457,
+   "title": {
+    "native": "フールナイト",
+    "romaji": "Fool Night",
+    "english": "Fool Night"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "FINISHED",
+   "meanScore": 82,
+   "averageScore": 82,
+   "popularity": 60068,
+   "favourites": 1318,
+   "source": "MANGA",
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 26
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Shaft"
+     },
+     {
+      "name": "Sunrise"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213457",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/foolnight_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.foolnight.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81991076",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 189123,
+   "title": {
+    "native": "アオのハコ Season２",
+    "romaji": "Ao no Hako Season 2",
+    "english": "Blue Box Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 83,
+   "averageScore": 83,
+   "popularity": 58401,
+   "favourites": 1216,
+   "source": "MANGA",
+   "genres": [
+    "Romance",
+    "Slice of Life",
+    "Sports"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Electric Circus"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/189123",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/aonohako_PR/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://aonohako-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81663323",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@aonohako_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/aonohako_ig/",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 210482,
+   "title": {
+    "native": "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+    "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+    "english": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 11,
+   "status": "FINISHED",
+   "meanScore": 86,
+   "averageScore": 86,
+   "popularity": 57900,
+   "favourites": 1917,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Mystery",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 25
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "david production"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/210482",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/anime_jojo",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://jojo-portal-anime.com/sbr/",
+     "type": "INFO"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/jojotheanimation/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/82116553",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213805,
+   "title": {
+    "native": "氷の城壁 第2期",
+    "romaji": "Koori no Jouheki 2nd Season",
+    "english": "The Ramparts of Ice Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 84,
+   "averageScore": 84,
+   "popularity": 46802,
+   "favourites": 1135,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 2
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio KAI"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213805",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://korinojoheki-pr.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/korinojoheki_pr/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/82031882",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 178083,
+   "title": {
+    "native": "東京リベンジャーズ 三天戦争編",
+    "romaji": "Tokyo Revengers: Santen Sensou-hen",
+    "english": "Tokyo Revengers: War of the Three Titans Arc"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 78,
+   "averageScore": 78,
+   "popularity": 43826,
+   "favourites": 804,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "LIDENFILMS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/178083",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://tokyo-revengers-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@anime_toman_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@animetoman",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/anime_toman",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Hulu",
+     "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 207191,
+   "title": {
+    "native": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+    "english": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 77,
+   "averageScore": 77,
+   "popularity": 40931,
+   "favourites": 749,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "diomedéa"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/207191",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/horemajo_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://horemajo-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 172192,
+   "title": {
+    "native": "帰還者の魔法は特別です 第2期",
+    "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+    "english": "A Returner's Magic Should be Special Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 69,
+   "averageScore": 69,
+   "popularity": 39893,
+   "favourites": 543,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Arvo Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/172192",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/returners_magic",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://returners-magic.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432495",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206949,
+   "title": {
+    "native": "凶乱令嬢ニア・リストン",
+    "romaji": "Kyouran Reijou Nia Liston",
+    "english": "Nia Liston: The Merciless Maiden"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 25,
+   "status": "RELEASING",
+   "meanScore": 74,
+   "averageScore": 73,
+   "popularity": 37825,
+   "favourites": 573,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "KONAMI animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206949",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kyoranreijo_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kyoranreijo-pr.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39540",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433665",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/tvod2397yt",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 186541,
+   "title": {
+    "native": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+    "english": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 69,
+   "averageScore": 68,
+   "popularity": 36484,
+   "favourites": 514,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Mecha",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "studio A-CAT"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/186541",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/saikyosoubi",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://saikyosoubi.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206814,
+   "title": {
+    "native": "ドラゴンボール超 ビルス",
+    "romaji": "Dragon Ball Super: Beerus",
+    "english": "Dragon Ball Super: Beerus"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 80,
+   "averageScore": 80,
+   "popularity": 35225,
+   "favourites": 921,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Toei Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206814",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://dragonball-super.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://dragonball-super.com/en/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/DB_anime_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/83189604",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 185756,
+   "title": {
+    "native": "転生貴族、鑑定スキルで成り上がる 第3期",
+    "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+    "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "FINISHED",
+   "meanScore": 71,
+   "averageScore": 71,
+   "popularity": 35016,
+   "favourites": 495,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 28
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "GeyeG Pictures"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/185756",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kanteiskill",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://kanteiskill.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GG5H5XQMD/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/onlibp0le1",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432255",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@kanteiskill",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/kanteiskill_official/",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 202250,
+   "title": {
+    "native": "貸した魔力は【リボ払い】で強制徴収",
+    "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+    "english": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 62,
+   "averageScore": 62,
+   "popularity": 32520,
+   "favourites": 378,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SynergySP"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/202250",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/revo_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://revo-anime.com",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385867/magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432615",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 169581,
+   "title": {
+    "native": "マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる",
+    "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+    "english": "Magical Explorer"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 69,
+   "averageScore": 69,
+   "popularity": 31759,
+   "favourites": 498,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 27
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "WHITE FOX"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/169581",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/Majieku_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://majieku.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384003/magical-explorer",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 191788,
+   "title": {
+    "native": "アオアシ 第2期",
+    "romaji": "Aoashi 2nd Season",
+    "english": "Aoashi Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 24,
+   "status": "RELEASING",
+   "meanScore": 83,
+   "averageScore": 82,
+   "popularity": 31193,
+   "favourites": 577,
+   "source": "MANGA",
+   "genres": [
+    "Sports"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "TMS Entertainment"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/191788",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/aoashi_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://aoashi-pr.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/aoashi",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLYavYYpKm3cc",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/1627dg47zxl",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 205896,
+   "title": {
+    "native": "信者ゼロの女神サマと始める異世界攻略",
+    "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "english": "Full Clearing Another World under a Goddess with Zero Believers"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 66,
+   "averageScore": 65,
+   "popularity": 30625,
+   "favourites": 302,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "HORNETS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/205896",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://zero-believers-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/zero_believers",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 204389,
+   "title": {
+    "native": "野生のラスボスが現れた！ 第2期",
+    "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
+    "english": "A Wild Last Boss Appeared! Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "FINISHED",
+   "meanScore": 77,
+   "averageScore": 76,
+   "popularity": 29033,
+   "favourites": 485,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 26
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "WAO World"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/204389",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/lastboss_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://lastboss-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 152677,
+   "title": {
+    "native": "探偵はもう、死んでいる。Season2",
+    "romaji": "Tantei wa Mou, Shindeiru. Season 2",
+    "english": "The Detective Is Already Dead Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 70,
+   "averageScore": 69,
+   "popularity": 28785,
+   "favourites": 406,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Romance",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "ENGI"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/152677",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/tanteiwamou_",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://tanmoshi-anime.jp/Season2/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209219,
+   "title": {
+    "native": "転生ゴブリンだけど質問ある？",
+    "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+    "english": "So What's Wrong with Getting Reborn as a Goblin?"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 64,
+   "averageScore": 64,
+   "popularity": 27688,
+   "favourites": 308,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "BAKKKA"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209219",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/tengobu_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://tengobu-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433441",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/ffeb3x9fd5",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 211778,
+   "title": {
+    "native": "世界最強の魔女、始めました",
+    "romaji": "Sekai Saikyou no Majo, Hajimemashita",
+    "english": "The World's Strongest Witch"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 72,
+   "averageScore": 71,
+   "popularity": 27581,
+   "favourites": 334,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Bridge"
+     },
+     {
+      "name": "Aisle"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/211778",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://sekamajo-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/sekamajo_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432827",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209502,
+   "title": {
+    "native": "塩対応の佐藤さんが俺にだけ甘い",
+    "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "english": "The Cold Sato-san is Only Sweet to Me"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 66,
+   "averageScore": 65,
+   "popularity": 27481,
+   "favourites": 334,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Tezuka Productions"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209502",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/shioamaofficial",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@shioama_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/shioama_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://shioama-anime.com",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384014/the-cold-sato-san-is-only-sweet-to-me",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433556",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 204011,
+   "title": {
+    "native": "PSYREN -サイレン-",
+    "romaji": "PSYЯEN",
+    "english": "PSYREN"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 69,
+   "averageScore": 69,
+   "popularity": 27255,
+   "favourites": 376,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Satelight"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/204011",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://psyren-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/PSYREN_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://psyren-anime-global.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/psyrenanime_en",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371866/psyren",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 212503,
+   "title": {
+    "native": "冰剣の魔術師が世界を統べるⅡ",
+    "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "english": "The Iceblade Sorcerer Shall Rule the World II"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 66,
+   "averageScore": 65,
+   "popularity": 26814,
+   "favourites": 341,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Zero-G"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/212503",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/hyouken_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://hyouken-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432333",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 204650,
+   "title": {
+    "native": "桃源暗鬼 日光・華厳の滝編",
+    "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+    "english": "TOUGEN ANKI: Nikko Kegon Falls Arc"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 74,
+   "averageScore": 73,
+   "popularity": 25243,
+   "favourites": 387,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 2
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Hibari"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/204650",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://tougenanki-anime-global.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@tougen_anki",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@tougen_anki_project",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/tougenanki_anm",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://tougenanki-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GP5HJ84D2/tougen-anki",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2431878",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/dp/B0FCM3YGCQ",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81969861",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 180894,
+   "title": {
+    "native": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜",
+    "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+    "english": "Romelia War Chronicle"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 75,
+   "averageScore": 74,
+   "popularity": 24586,
+   "favourites": 303,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Atra"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/180894",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://romelia-senki.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/romelia_senki",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@anime.romeliasenki",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 187402,
+   "title": {
+    "native": "転生した大聖女は、聖女であることをひた隠す",
+    "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+    "english": "A Tale of the Secret Saint"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 70,
+   "averageScore": 69,
+   "popularity": 23121,
+   "favourites": 286,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Felix Film"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/187402",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/daiseijo_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://daiseijo-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371633",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2431959",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/1tnlbxdm3vt",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206401,
+   "title": {
+    "native": "FX戦士くるみちゃん",
+    "romaji": "FX Senshi Kurumi-chan",
+    "english": "FX Fighter Kurumi-chan"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "FINISHED",
+   "meanScore": 67,
+   "averageScore": 67,
+   "popularity": 21947,
+   "favourites": 225,
+   "source": "MANGA",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 1
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Passione"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206401",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://fxkurumi-info.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/fxkurumi_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://crunchyroll.com/series/GT00384001/fx-fighter-kurumi-chan",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 195571,
+   "title": {
+    "native": "朱色の仮面",
+    "romaji": "Shuiro no Kamen",
+    "english": "The Vermilion Mask"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 68,
+   "averageScore": 67,
+   "popularity": 21103,
+   "favourites": 280,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "100studio"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/195571",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://the-vermilion-mask.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/vermilion_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384015",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/vermilion_EN",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 209872,
+   "title": {
+    "native": "らんま1/2 (2024) 第3期",
+    "romaji": "Ranma 1/2 (2024) 3rd Season",
+    "english": "Ranma1/2 (2024) Season 3"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 80,
+   "averageScore": 79,
+   "popularity": 20391,
+   "favourites": 285,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "MAPPA"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209872",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://ranma-pr.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/ranma_pr",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81171925",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@ranma_pr",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 186742,
+   "title": {
+    "native": "とある暗部の少女共棲",
+    "romaji": "Toaru Anbu no ITEM",
+    "english": "A Certain Dark Item"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 11,
+   "status": "RELEASING",
+   "meanScore": 67,
+   "averageScore": 66,
+   "popularity": 19895,
+   "favourites": 224,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/186742",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/toaru_project",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://toaru-project.com/item/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 198727,
+   "title": {
+    "native": "千歳くんはラムネ瓶のなか 2クール",
+    "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
+    "english": "Chitose Is in the Ramune Bottle 2nd Cour"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 11,
+   "status": "RELEASING",
+   "meanScore": 80,
+   "averageScore": 78,
+   "popularity": 19079,
+   "favourites": 276,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 13
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "feel."
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/198727",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://chiramune.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/anime_chiramune",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 176314,
+   "title": {
+    "native": "佐々木とピーちゃん シーズン２",
+    "romaji": "Sasaki to Pii-chan Season 2",
+    "english": "Sasaki and Peeps Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 71,
+   "averageScore": 70,
+   "popularity": 17976,
+   "favourites": 234,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mahou Shoujo"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SILVER LINK."
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/176314",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/sasaki_pichan",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://sasapi-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2412591",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 200455,
+   "title": {
+    "native": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+    "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+    "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 67,
+   "averageScore": 66,
+   "popularity": 16894,
+   "favourites": 193,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Jumondou"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/200455",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://yowaki-max-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/yowaki_max/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00365562",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 203275,
+   "title": {
+    "native": "デモンズ・クレスト",
+    "romaji": "Demons' Crest",
+    "english": "Devils' Crest"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 53,
+   "averageScore": 52,
+   "popularity": 15359,
+   "favourites": 145,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Production I.G"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/203275",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://demonscrest-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/demonscrestPR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 199007,
+   "title": {
+    "native": "#ゾンビさがしてます",
+    "romaji": "#Zombie Sagashitemasu",
+    "english": "#I'm Looking For a Zombie"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 58,
+   "averageScore": 58,
+   "popularity": 13635,
+   "favourites": 117,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror",
+    "Mystery",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Comet"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199007",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/zommasu_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://zommasu.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 178868,
+   "title": {
+    "native": "魔法騎士レイアース (2026)",
+    "romaji": "Magic Knight Rayearth (2026)",
+    "english": "Magic Knight Rayearth (2026)"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 70,
+   "averageScore": 69,
+   "popularity": 13544,
+   "favourites": 144,
+   "source": "MANGA",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mecha"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "E&H Production"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/178868",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/rayearth_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://rayearth-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@rayearth_info",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213657,
+   "title": {
+    "native": "夜桜さんちの大作戦 第2期 第2クール",
+    "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "english": "Mission: Yozakura Family Season 2 Part 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 76,
+   "averageScore": 74,
+   "popularity": 12172,
+   "favourites": 148,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SILVER LINK."
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213657",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://mission-yozakura-family.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/OfficialHitsuji",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@yozakura_family_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Hulu",
+     "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209499,
+   "title": {
+    "native": "TANK CHAIR-戦車椅子-",
+    "romaji": "TANK CHAIR: Sensha Isu",
+    "english": "TANK CHAIR"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 62,
+   "averageScore": 61,
+   "popularity": 10952,
+   "favourites": 124,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "POLYGON PICTURES"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209499",
+   "externalLinks": [
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@anime_tankchair",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.tankchair-anime.com/en/index.php",
+     "type": "INFO"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/anime_tankchair/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/anime_tankchair",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.tankchair-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0FYBTVJ1JB731K9U0XDE7U20F1",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 218039,
+   "title": {
+    "native": "デヴァンプス",
+    "romaji": "DemVAMPS",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 75,
+   "averageScore": 66,
+   "popularity": 8759,
+   "favourites": 116,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "HEVN STAGE"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/218039",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://demvamps.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/Demvampspj",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/demvamps_pj",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@DemVamps",
+     "type": "STREAMING"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@demvamps",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLOV8ENjl7EVU",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 212799,
+   "title": {
+    "native": "マロニエ王国の七人の騎士",
+    "romaji": "Marronnier Oukoku no Shichinin no Kishi",
+    "english": "The Seven Knights of the Marronnier Kingdom"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 20,
+   "status": "RELEASING",
+   "meanScore": 72,
+   "averageScore": 71,
+   "popularity": 8707,
+   "favourites": 74,
+   "source": "MANGA",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/212799",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.nhk-character.com/chara/marronnier/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/MarronnierAnime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/dp/B0HG6N5R36",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 187316,
+   "title": {
+    "native": "幻想水滸伝",
+    "romaji": "Gensou Suikoden",
+    "english": "Suikoden"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 23,
+   "status": "RELEASING",
+   "meanScore": 57,
+   "averageScore": 57,
+   "popularity": 8673,
+   "favourites": 95,
+   "source": "VIDEO_GAME",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "KONAMI animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/187316",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/Suikoden_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://suikoden-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://suikoden-anime.com/en/",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@SuikodenTheAnime-EN/videos",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00393473/suikoden",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLe-9lGJEv2i4",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 200294,
+   "title": {
+    "native": "超巡！超条先輩",
+    "romaji": "Choujun! Choujou Senpai",
+    "english": "Super Psychic Policeman Chojo"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 67,
+   "averageScore": 65,
+   "popularity": 8621,
+   "favourites": 93,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Arvo Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/200294",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://chojun-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/Chojun_Anime/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384013/super-psychic-policeman-chojo",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/show/VLPLOokMcLWT1nA?sbp=KgtPeUx3a1g0Q0djTUAB",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 160803,
+   "title": {
+    "native": "魔法少女育成計画 restart",
+    "romaji": "Mahou Shoujo Ikusei Keikaku: restart",
+    "english": "MAGICAL GIRL RAISING PROJECT restart"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 64,
+   "averageScore": 62,
+   "popularity": 8385,
+   "favourites": 84,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Thriller"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "SynergySP"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/160803",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://mahoiku.com/anime/restart",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@mahoiku2official",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/MGRP_PrjRestart",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "OceanVeil",
+     "url": "https://oceanveil.net/anime_titles/544",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTPDFXU5mBC8",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 203473,
+   "title": {
+    "native": "恐怖コレクター",
+    "romaji": "Kyoufu Collector",
+    "english": "HORROR COLLECTOR"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 52,
+   "averageScore": 51,
+   "popularity": 8262,
+   "favourites": 67,
+   "source": "OTHER",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 10
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Palette"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/203473",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.nhk-character.com/chara/kyoufucollector",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/nep_horcol",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383993",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 202079,
+   "title": {
+    "native": "おじさんはカワイイものがお好き。",
+    "romaji": "Oji-san wa Kawaii Mono ga Osuki.",
+    "english": "Uncle's Obsession with Cute Things"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 65,
+   "averageScore": 63,
+   "popularity": 7152,
+   "favourites": 77,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "LIDENFILMS"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/202079",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://ojikawa.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/ojikawa_comic",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385445/uncles-obsession-with-cute-things",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTx6Ft3jb3mg",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209463,
+   "title": {
+    "native": "彼方から",
+    "romaji": "Kanata Kara",
+    "english": "From Far Away"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 72,
+   "averageScore": 70,
+   "popularity": 7059,
+   "favourites": 58,
+   "source": "MANGA",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 5
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio DEEN"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209463",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://kanatakara-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kanatakara_anm",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
+     "type": "STREAMING"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/vbssu42k2p",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 216895,
+   "title": {
+    "native": "蒼き伝承 ウェルシュ&シェーダー",
+    "romaji": "Aoki Denshou: Welsh & Shedar",
+    "english": "Welsh & Shedar"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 60,
+   "averageScore": 59,
+   "popularity": 6179,
+   "favourites": 66,
+   "source": "ORIGINAL",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 2
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Massket"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/216895",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://welshandshedar-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/WelshAndShedar",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209562,
+   "title": {
+    "native": "バーテックスフォース",
+    "romaji": "Vertex Force",
+    "english": "VERTEX FORCE"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 55,
+   "averageScore": 54,
+   "popularity": 5563,
+   "favourites": 54,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Shogakukan Music & Digital Entertainment"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209562",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/vertexforce",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://vertexforce.jp/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00365619/vertex-force",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213658,
+   "title": {
+    "native": "ダイヤのA actⅡ -Second Season- 第2クール",
+    "romaji": "Diamond no Ace act II: Second Season Part 2",
+    "english": "Ace of the Diamond act II -Second Season-"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 87,
+   "averageScore": 83,
+   "popularity": 5474,
+   "favourites": 84,
+   "source": "MANGA",
+   "genres": [
+    "Sports"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 11
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "OLM"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213658",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://diaace.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/diaace_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 199594,
+   "title": {
+    "native": "てつりょー！meet with 鉄道むすめ",
+    "romaji": "Tetsuryou! meet with Tetsudou Musume",
+    "english": "TETSURYO! Meet With Tetsudou Musume"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 61,
+   "averageScore": 60,
+   "popularity": 4827,
+   "favourites": 34,
+   "source": "OTHER",
+   "genres": [
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "East Fish Studio"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199594",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/tetsuryo_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://tetsuryo-anime.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39542",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 199353,
+   "title": {
+    "native": "大王饶命 第三季",
+    "romaji": "Dawang Raoming 3",
+    "english": "Master's Mercy 3"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 16,
+   "status": "FINISHED",
+   "meanScore": 83,
+   "averageScore": 78,
+   "popularity": 4475,
+   "favourites": 99,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Big Firebird Cultural Media"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199353",
+   "externalLinks": [
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/7485610158",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002001zvj4ts/r4100qy0hqu.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/play/j89c7xq02pn3g3d/w41026g7uda-EP01:_Master's_Mercy_3",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 188034,
+   "title": {
+    "native": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+    "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 77,
+   "averageScore": 75,
+   "popularity": 4396,
+   "favourites": 83,
+   "source": "MANGA",
+   "genres": [
+    "Comedy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "P.A.WORKS"
+     },
+     {
+      "name": "Actas"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/188034",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/garupan_love2",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://gup-mottolovelove.jp/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 199426,
+   "title": {
+    "native": "ホテル・インヒューマンズ 第2期",
+    "romaji": "Hotel Inhumans 2nd Season",
+    "english": "HOTEL INHUMANS Season 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 64,
+   "averageScore": 61,
+   "popularity": 4278,
+   "favourites": 43,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Bridge"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199426",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/HIH_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://hotel-inhumans.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLL3w2EaZKrjI",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 213068,
+   "title": {
+    "native": "獣王武神ダンデヴァイン",
+    "romaji": "Juuou Mujin Dandivine",
+    "english": "Dandivine"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 50,
+   "averageScore": 50,
+   "popularity": 4032,
+   "favourites": 27,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "LIDENFILMS"
+     },
+     {
+      "name": "Kayac Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/213068",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://gattaishin.com/dandivine/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/gattaishin",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385792/dandivine",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 179876,
+   "title": {
+    "native": "DARK MACHINE -The Animation-",
+    "romaji": "DARK MACHINE: The Animation",
+    "english": "DARK MACHINE THE ANIMATION"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 11,
+   "status": "RELEASING",
+   "meanScore": 53,
+   "averageScore": 52,
+   "popularity": 3931,
+   "favourites": 38,
+   "source": "OTHER",
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 14
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Production +h"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/179876",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@DarkMachineGame",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.fujitv.co.jp/darkmachine_anime/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/dark__machine",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 215835,
+   "title": {
+    "native": "うまゆるふるげ〜と!",
+    "romaji": "Umayuru: Full Gate!",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 26,
+   "status": "RELEASING",
+   "meanScore": 75,
+   "averageScore": 71,
+   "popularity": 3394,
+   "favourites": 33,
+   "source": "VIDEO_GAME",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 27
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "AtoriE"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/215835",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLNoVytAHV6zA",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 187990,
+   "title": {
+    "native": "Battle Spirits [Re] 絶界の空",
+    "romaji": "Battle Spirits [Re] Zekkai no Kuu",
+    "english": "Battle Spirits [Re] Zekkai No Ku"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 53,
+   "averageScore": 52,
+   "popularity": 2213,
+   "favourites": 25,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Bandai Namco Pictures"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/187990",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/bs_official",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/bs_animation",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.bn-pictures.co.jp/battlespirits/",
+     "type": "INFO"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385703/battle-spirits-re-zekkai-no-ku",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLWdHQdMNZfrM",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 216557,
+   "title": {
+    "native": "ケロロ軍曹☆",
+    "romaji": "Keroro Gunsou☆",
+    "english": "KERORO☆"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 62,
+   "averageScore": 60,
+   "popularity": 2145,
+   "favourites": 19,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Bandai Namco Pictures"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/216557",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/keroro_anime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@keroro",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383995/",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 199068,
+   "title": {
+    "native": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+    "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
+    "english": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 13,
+   "status": "RELEASING",
+   "meanScore": 64,
+   "averageScore": 59,
+   "popularity": 1752,
+   "favourites": 22,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sports"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 1
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "M.S.C"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/199068",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/shintenianime",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "http://tenipuri.jp/u17/selection-match/",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@アニメ新テニスの王子様オフィシャ",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G65VP3106/the-prince-of-tennis-ii",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 209032,
+   "title": {
+    "native": "魔法の姉妹ルルットリリィ 第2クール",
+    "romaji": "Mahou no Shimai LuluttoLilly Part 2",
+    "english": "Magical Sisters LuluttoLilly Part 2"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 70,
+   "averageScore": 64,
+   "popularity": 1623,
+   "favourites": 13,
+   "source": "ORIGINAL",
+   "genres": [
+    "Mahou Shoujo",
+    "Music"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 4
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Pierrot"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209032",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/luluttolilly",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.luluttolilly.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://v-storage.jp/pierrot_magicalgirls/msll-global-website/",
+     "type": "INFO"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/luluttolilly/",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "TikTok",
+     "url": "https://www.tiktok.com/@luluttolilly",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 177636,
+   "title": {
+    "native": "ニンジャ スクーラー パイロットフィルム",
+    "romaji": "NINJA SKOOLER Pilot Film",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 1,
+   "status": "FINISHED",
+   "meanScore": 70,
+   "averageScore": 63,
+   "popularity": 1346,
+   "favourites": 7,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 6
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "breccia"
+     },
+     {
+      "name": "Kinema Citrus"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/177636",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/watch?v=hfrbzeG6v2I",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 218532,
+   "title": {
+    "native": "猫猫のひとりごと 第3期",
+    "romaji": "Maomao no Hitorigoto 3rd Season",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 70,
+   "averageScore": null,
+   "popularity": 743,
+   "favourites": 14,
+   "source": "LIGHT_NOVEL",
+   "genres": [
+    "Comedy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 5
+   },
+   "studios": {
+    "nodes": []
+   },
+   "siteUrl": "https://anilist.co/anime/218532",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLtdSPZNWT1AtlB6oZ-OLqZKXwMdMnIDiC",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/kusuriya_PR",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 214536,
+   "title": {
+    "native": "カードファイト!! ヴァンガード Divinez 運命星戦編",
+    "romaji": "Cardfight!! Vanguard Divinez Unmei Seisen-hen",
+    "english": "CARDFIGHT!! VANGUARD Divinez: Parallactic Fate"
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": 3,
+   "status": "FINISHED",
+   "meanScore": 66,
+   "averageScore": 62,
+   "popularity": 622,
+   "favourites": 9,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 7
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Kinema Citrus"
+     },
+     {
+      "name": "Gift-o’-Animation"
+     },
+     {
+      "name": "Studio JEMI"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214536",
+   "externalLinks": [
+    {
+     "site": "Twitter",
+     "url": "https://x.com/cfvanguard_PR",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://anime.cf-vanguard.com/vgd/",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 218938,
+   "title": {
+    "native": "ホタルの嫁入り ちょいたし",
+    "romaji": "Hotaru no Yomeiri: Choitashi",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 63,
+   "averageScore": null,
+   "popularity": 490,
+   "favourites": 5,
+   "source": "MANGA",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 12
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "NOKID"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/218938",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLV77yjiLf5Gc",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/hotaru_anime_pr",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 217627,
+   "title": {
+    "native": "仙逆剧场版 弑仙之战",
+    "romaji": "Xian Ni Movie: Shi Xian Zhi Zhan",
+    "english": "Renegade Immortal: Slaying the Blood Progenitor"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 1,
+   "status": "FINISHED",
+   "meanScore": 85,
+   "averageScore": 75,
+   "popularity": 410,
+   "favourites": 13,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 1
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Build Dream"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217627",
+   "externalLinks": [
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/6904550522",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200fcns51n/f4102uapkq3.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/album/eictp4vmi455icp",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 208367,
+   "title": {
+    "native": "Duel Masters LOST ～断罪の少年～",
+    "romaji": "Duel Masters LOST: Danzai no Shounen",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 4,
+   "status": "RELEASING",
+   "meanScore": 60,
+   "averageScore": null,
+   "popularity": 381,
+   "favourites": 7,
+   "source": "MANGA",
+   "genres": [
+    "Adventure",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 9
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "J.C.STAFF"
+     },
+     {
+      "name": "Shogakukan Music & Digital Entertainment"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/208367",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.shopro.co.jp/anime/duelmasters_lost/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/duema_anime",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 209709,
+   "title": {
+    "native": "しろたん",
+    "romaji": "Sirotan",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "TV",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 59,
+   "averageScore": null,
+   "popularity": 381,
+   "favourites": 6,
+   "source": "OTHER",
+   "genres": [],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Lesprit"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/209709",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@AnimeSirotan_off",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.tv-asahi.co.jp/sirotan/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/anime_sirotan",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 206215,
+   "title": {
+    "native": "武动乾坤 第7季",
+    "romaji": "Wu Dong Qiankun 7",
+    "english": null
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 24,
+   "status": "RELEASING",
+   "meanScore": 85,
+   "averageScore": null,
+   "popularity": 366,
+   "favourites": 18,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 29
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Motion Magic"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206215",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc002006ukshj8/i4101r1xqf1.html",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206189,
+   "title": {
+    "native": "诛仙 最终季",
+    "romaji": "Zhu Xian Final",
+    "english": null
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 26,
+   "status": "RELEASING",
+   "meanScore": 79,
+   "averageScore": null,
+   "popularity": 364,
+   "favourites": 11,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 8,
+    "day": 21
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Cloud Art"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206189",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200w9z1axf.html",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 214974,
+   "title": {
+    "native": "大夏守墓人",
+    "romaji": "Da Xia Shou Mu Ren",
+    "english": "The Guardian of Daxia"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 59,
+   "status": "RELEASING",
+   "meanScore": 65,
+   "averageScore": null,
+   "popularity": 346,
+   "favourites": 3,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 30
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Soyep"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/214974",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200kums5rm/c41011ty8o9.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/album/u8v9n7jt737ky4v",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 219986,
+   "title": {
+    "native": "斗破苍穹剧场版 双帝之战",
+    "romaji": "Doupo Cangqiong Movie: Shuang Di Zhi Zhan",
+    "english": "Battle Through The Heavens: Battle Of The Two Emperors"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 1,
+   "status": "FINISHED",
+   "meanScore": 83,
+   "averageScore": 72,
+   "popularity": 329,
+   "favourites": 19,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 22
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Motion Magic"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219986",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200u6gslvo/u41023y7dqy.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/5898310988",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 168085,
+   "title": {
+    "native": "大理寺日志 第3季",
+    "romaji": "Dali Si Rizhi 3",
+    "english": "White Cat Legend 3"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 16,
+   "status": "FINISHED",
+   "meanScore": 67,
+   "averageScore": null,
+   "popularity": 311,
+   "favourites": 6,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 15
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Nice Boat Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/168085",
+   "externalLinks": [
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/5644660975",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200gkkin7o.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLCM6UKPQ4QMA",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 206244,
+   "title": {
+    "native": "罗小黑战记 学前篇",
+    "romaji": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
+    "english": null
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 6,
+   "status": "FINISHED",
+   "meanScore": 80,
+   "averageScore": null,
+   "popularity": 280,
+   "favourites": 10,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 30
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "HMCH"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/206244",
+   "externalLinks": [
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/2019071187",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://twitter.com/lxhcat",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/media/md1733/",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Instagram",
+     "url": "https://www.instagram.com/lxhcat_official/?hl=en",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 216620,
+   "title": {
+    "native": "灵境行者",
+    "romaji": "Lingjing Xingzhe",
+    "english": "Spiritual Realm Walker"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 24,
+   "status": "RELEASING",
+   "meanScore": 80,
+   "averageScore": null,
+   "popularity": 251,
+   "favourites": 7,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Supernatural"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 3
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Motion Magic"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/216620",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc0020082u0tna/l41027ih4yx.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/album/4k07bqf0y57nfnl",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLe-UOCnEc6J8",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 207217,
+   "title": {
+    "native": "子猫の配達員うーにゃん (2026)",
+    "romaji": "Koneko no Haitatsuin Uunyan (2026)",
+    "english": "Delivery Kitten Unyan (2026)"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 3,
+   "status": "RELEASING",
+   "meanScore": 54,
+   "averageScore": null,
+   "popularity": 195,
+   "favourites": 4,
+   "source": "ORIGINAL",
+   "genres": [
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 27
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Studio Nanahoshi"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/207217",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.studio-nanahoshi.com/unyan-anime-ep01",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/watch?v=Rya5HXrNeww",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Official Site",
+     "url": "https://www.studio-nanahoshi.com/unyan-main",
+     "type": "INFO"
+    }
+   ]
+  },
+  {
+   "id": 220171,
+   "title": {
+    "native": "牧神记5",
+    "romaji": "Mu Shen Ji 5",
+    "english": null
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 26,
+   "status": "RELEASING",
+   "meanScore": 86,
+   "averageScore": null,
+   "popularity": 170,
+   "favourites": 8,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 18
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Sparkly Key Animation"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/220171",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLBakWosU0sfjzq5MHaM7L_y7RzT6tGfps",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili",
+     "url": "https://www.bilibili.com/bangumi/media/md21082961",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2117053",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 217624,
+   "title": {
+    "native": "ぷちきゅあ～Precure Fairies～ シーズン4",
+    "romaji": "PetitCure: Precure Fairies Season 4",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 56,
+   "averageScore": null,
+   "popularity": 158,
+   "favourites": 3,
+   "source": "ORIGINAL",
+   "genres": [
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 1
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "IKIF+"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217624",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.toei-anim.co.jp/petitcure/",
+     "type": "INFO"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@petitcure",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 217628,
+   "title": {
+    "native": "完美世界 第七季",
+    "romaji": "Wanmei Shijie 7",
+    "english": null
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 52,
+   "status": "RELEASING",
+   "meanScore": 86,
+   "averageScore": null,
+   "popularity": 134,
+   "favourites": 10,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 9,
+    "day": 18
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "Foch"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/217628",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mcv8hkc8zk8lnov/x0036x5qqsr.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/album/oz5ppkfjx9niv57",
+     "type": "STREAMING"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxOs22nkVmnKfl20-jrXc1pflxjHKFnRf",
+     "type": "STREAMING"
+    },
+    {
+     "site": "Weibo",
+     "url": "https://weibo.com/u/7453780346",
+     "type": "SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": 220663,
+   "title": {
+    "native": "おしゃべりジュエリーと怪盗の群れ パイロット版",
+    "romaji": "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+    "english": "The Chatty Jewel and the Phantom Thieves (PILOT)"
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 1,
+   "status": "FINISHED",
+   "meanScore": 74,
+   "averageScore": null,
+   "popularity": 117,
+   "favourites": 1,
+   "source": "ORIGINAL",
+   "genres": [
+    "Action",
+    "Mystery"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 12,
+    "day": 3
+   },
+   "studios": {
+    "nodes": []
+   },
+   "siteUrl": "https://anilist.co/anime/220663",
+   "externalLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/watch?v=lOu6cCmBgeA",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 215298,
+   "title": {
+    "native": "傲风",
+    "romaji": "Aofeng",
+    "english": "Allure of the Warring Goddess"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": null,
+   "status": "RELEASING",
+   "meanScore": 43,
+   "averageScore": null,
+   "popularity": 104,
+   "favourites": 3,
+   "source": "OTHER",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 11,
+    "day": 27
+   },
+   "studios": {
+    "nodes": []
+   },
+   "siteUrl": "https://anilist.co/anime/215298",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200939kix6/s4102uwehtn.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/album/54v90hhtttmfmmo",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 219034,
+   "title": {
+    "native": "狂王2",
+    "romaji": "Kuang Wang 2",
+    "english": "Asura S2"
+   },
+   "countryOfOrigin": "CN",
+   "format": "ONA",
+   "episodes": 14,
+   "status": "FINISHED",
+   "meanScore": 62,
+   "averageScore": null,
+   "popularity": 50,
+   "favourites": 2,
+   "source": "MANGA",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 8
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "BYMENT"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219034",
+   "externalLinks": [
+    {
+     "site": "Tencent Video",
+     "url": "https://v.qq.com/x/cover/mzc00200w9b1yx3/e410224vip6.html",
+     "type": "STREAMING"
+    },
+    {
+     "site": "WeTV",
+     "url": "https://wetv.vip/en/album/s3ludyxb77gpl4y",
+     "type": "STREAMING"
+    }
+   ]
+  },
+  {
+   "id": 219507,
+   "title": {
+    "native": "お茶犬 ーちょびっとものがたりー",
+    "romaji": "Ocha-ken: Chobitto Monogatari",
+    "english": null
+   },
+   "countryOfOrigin": "JP",
+   "format": "ONA",
+   "episodes": 12,
+   "status": "RELEASING",
+   "meanScore": 30,
+   "averageScore": null,
+   "popularity": 31,
+   "favourites": 0,
+   "source": "OTHER",
+   "genres": [
+    "Slice of Life"
+   ],
+   "startDate": {
+    "year": 2026,
+    "month": 10,
+    "day": 19
+   },
+   "studios": {
+    "nodes": [
+     {
+      "name": "ProTribe"
+     }
+    ]
+   },
+   "siteUrl": "https://anilist.co/anime/219507",
+   "externalLinks": [
+    {
+     "site": "Official Site",
+     "url": "https://www.ocha-ken.com/",
+     "type": "INFO"
+    },
+    {
+     "site": "Twitter",
+     "url": "https://x.com/ochakenofficial",
+     "type": "SOCIAL"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@ochakenofficial",
+     "type": "STREAMING"
+    }
+   ]
+  }
+ ]
+}

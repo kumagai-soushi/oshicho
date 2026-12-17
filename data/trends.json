@@ -1,0 +1,1781 @@
+{
+ "asOf": "2026-12-17",
+ "period": "2026年下半期",
+ "sections": [
+  {
+   "id": "anime-2026fall-tier",
+   "category": "anime",
+   "title": "2026秋アニメ ティア表",
+   "kind": "tier",
+   "note": "AniListの平均点と人気をもとに、国内の評判で補正した独断ティア。中国配信作・パイロット版は除外。",
+   "asOf": "2026-12-17",
+   "source": {
+    "name": "AniList",
+    "url": "https://anilist.co/search/anime?season=FALL&year=2026"
+   },
+   "items": [
+    {
+     "id": "anime-2026fall-black-clover-2nd-season",
+     "title": "ブラッククローバー 第2期",
+     "tier": "SS",
+     "rank": null,
+     "meta": "Studio Pierrot／マンガ原作",
+     "comment": "AniList平均88点・人気3位",
+     "url": "http://bclover.jp/"
+    },
+    {
+     "id": "anime-2026fall-jojo-no-kimyou-na-bouken-steel-ball-run-2nd-3rd",
+     "title": "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+     "tier": "SS",
+     "rank": null,
+     "meta": "david production／マンガ原作",
+     "comment": "AniList平均86点・人気11位",
+     "url": "https://jojo-portal-anime.com/sbr/"
+    },
+    {
+     "id": "anime-2026fall-kusuriya-no-hitorigoto-3rd-season",
+     "title": "薬屋のひとりごと 第3期",
+     "tier": "SS",
+     "rank": null,
+     "meta": "OLM／ラノベ原作",
+     "comment": "AniList平均85点・人気2位",
+     "url": "https://kusuriyanohitorigoto.jp/season3/"
+    },
+    {
+     "id": "anime-2026fall-koori-no-jouheki-2nd-season",
+     "title": "氷の城壁 第2期",
+     "tier": "S",
+     "rank": null,
+     "meta": "Studio KAI／マンガ原作",
+     "comment": "AniList平均84点・人気12位",
+     "url": "https://korinojoheki-pr.com/"
+    },
+    {
+     "id": "anime-2026fall-ao-no-hako-season-2",
+     "title": "アオのハコ Season２",
+     "tier": "S",
+     "rank": null,
+     "meta": "Electric Circus／マンガ原作",
+     "comment": "AniList平均83点・人気10位",
+     "url": "https://aonohako-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-aoashi-2nd-season",
+     "title": "アオアシ 第2期",
+     "tier": "S",
+     "rank": null,
+     "meta": "TMS Entertainment／マンガ原作",
+     "comment": "AniList平均83点・人気22位",
+     "url": "https://aoashi-pr.com/"
+    },
+    {
+     "id": "anime-2026fall-cyberpunk-edgerunners-2",
+     "title": "サイバーパンク: エッジランナーズ2",
+     "tier": "S",
+     "rank": null,
+     "meta": "TRIGGER／ゲーム原作",
+     "comment": "AniList平均82点・人気1位",
+     "url": "https://www.cyberpunk.net/ja/edgerunners2"
+    },
+    {
+     "id": "anime-2026fall-fool-night",
+     "title": "フールナイト",
+     "tier": "S",
+     "rank": null,
+     "meta": "Shaft・Sunrise／マンガ原作",
+     "comment": "AniList平均82点・人気9位",
+     "url": "https://www.foolnight.com/"
+    },
+    {
+     "id": "anime-2026fall-hotaru-no-yomeiri",
+     "title": "ホタルの嫁入り",
+     "tier": "S",
+     "rank": null,
+     "meta": "david production／マンガ原作",
+     "comment": "AniList平均77点・人気5位",
+     "url": "https://hotaru-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-diamond-no-ace-act-ii-second-season-part-2",
+     "title": "ダイヤのA actⅡ -Second Season- 第2クール",
+     "tier": "A",
+     "rank": null,
+     "meta": "OLM／マンガ原作",
+     "comment": "AniList平均87点・人気56位",
+     "url": "https://diaace.com/"
+    },
+    {
+     "id": "anime-2026fall-tempal-item-no-chikara",
+     "title": "テムパル～アイテムの力～",
+     "tier": "A",
+     "rank": null,
+     "meta": "J.C.STAFF／マンガ原作",
+     "comment": "AniList平均80点・人気4位",
+     "url": "https://tempal-anime.net/"
+    },
+    {
+     "id": "anime-2026fall-dragon-ball-super-beerus",
+     "title": "ドラゴンボール超 ビルス",
+     "tier": "A",
+     "rank": null,
+     "meta": "Toei Animation",
+     "comment": "AniList平均80点・人気18位",
+     "url": "https://dragonball-super.com/"
+    },
+    {
+     "id": "anime-2026fall-ranma-1-2-2024-3rd-season",
+     "title": "らんま1/2 (2024) 第3期",
+     "tier": "A",
+     "rank": null,
+     "meta": "MAPPA／マンガ原作",
+     "comment": "AniList平均80点・人気36位",
+     "url": "https://ranma-pr.com/"
+    },
+    {
+     "id": "anime-2026fall-chitose-kun-wa-ramune-bin-no-naka-part-2",
+     "title": "千歳くんはラムネ瓶のなか 2クール",
+     "tier": "A",
+     "rank": null,
+     "meta": "feel.／ラノベ原作",
+     "comment": "AniList平均80点・人気38位",
+     "url": "https://chiramune.com/"
+    },
+    {
+     "id": "anime-2026fall-tokyo-revengers-santen-sensou-hen",
+     "title": "東京リベンジャーズ 三天戦争編",
+     "tier": "A",
+     "rank": null,
+     "meta": "LIDENFILMS／マンガ原作",
+     "comment": "AniList平均78点・人気13位",
+     "url": "https://tokyo-revengers-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta",
+     "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+     "tier": "A",
+     "rank": null,
+     "meta": "diomedéa／ラノベ原作",
+     "comment": "AniList平均77点・人気14位",
+     "url": "https://horemajo-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-tensei-shitara-ken-deshita-2nd-season",
+     "title": "転生したら剣でした 第2期",
+     "tier": "A",
+     "rank": null,
+     "meta": "C2C／ラノベ原作",
+     "comment": "AniList平均76点・人気8位",
+     "url": "https://tenken-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+     "title": "夜桜さんちの大作戦 第2期 第2クール",
+     "tier": "A",
+     "rank": null,
+     "meta": "SILVER LINK.／マンガ原作",
+     "comment": "AniList平均76点・人気44位",
+     "url": "https://mission-yozakura-family.com/"
+    },
+    {
+     "id": "anime-2026fall-seitokai-ni-mo-ana-wa-aru",
+     "title": "生徒会にも穴はある！",
+     "tier": "A",
+     "rank": null,
+     "meta": "Passione／マンガ原作",
+     "comment": "AniList平均75点・人気6位",
+     "url": "https://nama-anaru.com/"
+    },
+    {
+     "id": "anime-2026fall-yasei-no-last-boss-ga-arawareta-2nd-season",
+     "title": "野生のラスボスが現れた！ 第2期",
+     "tier": "B",
+     "rank": null,
+     "meta": "WAO World／ラノベ原作",
+     "comment": "AniList平均77点・人気24位",
+     "url": "https://lastboss-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-girls-und-panzer-motto-love-love-sakusen-desu",
+     "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+     "tier": "B",
+     "rank": null,
+     "meta": "P.A.WORKS・Actas／マンガ原作",
+     "comment": "AniList平均77点・人気58位",
+     "url": "https://gup-mottolovelove.jp/"
+    },
+    {
+     "id": "anime-2026fall-romelia-senki-maou-wo-taoshita-nochi-mo-jinrui-y",
+     "title": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜",
+     "tier": "B",
+     "rank": null,
+     "meta": "Atra／ラノベ原作",
+     "comment": "AniList平均75点・人気32位",
+     "url": "https://romelia-senki.com/"
+    },
+    {
+     "id": "anime-2026fall-demvamps",
+     "title": "デヴァンプス",
+     "tier": "B",
+     "rank": null,
+     "meta": "HEVN STAGE／オリジナル",
+     "comment": "AniList平均75点・人気46位",
+     "url": "https://demvamps.com/"
+    },
+    {
+     "id": "anime-2026fall-umayuru-full-gate",
+     "title": "うまゆるふるげ〜と!",
+     "tier": "B",
+     "rank": null,
+     "meta": "AtoriE／ゲーム原作",
+     "comment": "AniList平均75点・人気62位",
+     "url": "https://anilist.co/anime/215835"
+    },
+    {
+     "id": "anime-2026fall-kyouran-reijou-nia-liston",
+     "title": "凶乱令嬢ニア・リストン",
+     "tier": "B",
+     "rank": null,
+     "meta": "KONAMI animation／ラノベ原作",
+     "comment": "AniList平均74点・人気16位",
+     "url": "https://kyoranreijo-pr.com/"
+    },
+    {
+     "id": "anime-2026fall-tougen-anki-nikko-kegon-no-taki-hen",
+     "title": "桃源暗鬼 日光・華厳の滝編",
+     "tier": "B",
+     "rank": null,
+     "meta": "Studio Hibari／マンガ原作",
+     "comment": "AniList平均74点・人気31位",
+     "url": "https://tougenanki-anime-global.com/"
+    },
+    {
+     "id": "anime-2026fall-tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-n",
+     "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+     "tier": "B",
+     "rank": null,
+     "meta": "P.A.WORKS／マンガ原作",
+     "comment": "AniList平均73点・人気7位",
+     "url": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/"
+    },
+    {
+     "id": "anime-2026fall-sekai-saikyou-no-majo-hajimemashita",
+     "title": "世界最強の魔女、始めました",
+     "tier": "B",
+     "rank": null,
+     "meta": "Bridge・Aisle／ラノベ原作",
+     "comment": "AniList平均72点・人気27位",
+     "url": "https://sekamajo-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-marronnier-oukoku-no-shichinin-no-kishi",
+     "title": "マロニエ王国の七人の騎士",
+     "tier": "B",
+     "rank": null,
+     "meta": "J.C.STAFF／マンガ原作",
+     "comment": "AniList平均72点・人気47位",
+     "url": "https://www.nhk-character.com/chara/marronnier/"
+    },
+    {
+     "id": "anime-2026fall-kanata-kara",
+     "title": "彼方から",
+     "tier": "B",
+     "rank": null,
+     "meta": "Studio DEEN／マンガ原作",
+     "comment": "AniList平均72点・人気53位",
+     "url": "https://kanatakara-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-tensei-kizoku-kantei-skill-de-nariagaru-3rd-seas",
+     "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+     "tier": "B",
+     "rank": null,
+     "meta": "GeyeG Pictures／ラノベ原作",
+     "comment": "AniList平均71点・人気19位",
+     "url": "https://kanteiskill.com/"
+    },
+    {
+     "id": "anime-2026fall-sasaki-to-pii-chan-season-2",
+     "title": "佐々木とピーちゃん シーズン２",
+     "tier": "B",
+     "rank": null,
+     "meta": "SILVER LINK.／ラノベ原作",
+     "comment": "AniList平均71点・人気39位",
+     "url": "https://sasapi-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-tantei-wa-mou-shindeiru-season-2",
+     "title": "探偵はもう、死んでいる。Season2",
+     "tier": "B",
+     "rank": null,
+     "meta": "ENGI／ラノベ原作",
+     "comment": "AniList平均70点・人気25位",
+     "url": "https://tanmoshi-anime.jp/Season2/"
+    },
+    {
+     "id": "anime-2026fall-tensei-shita-dai-seijo-wa-seijo-de-aru-koto-wo-h",
+     "title": "転生した大聖女は、聖女であることをひた隠す",
+     "tier": "B",
+     "rank": null,
+     "meta": "Felix Film／ラノベ原作",
+     "comment": "AniList平均70点・人気33位",
+     "url": "https://daiseijo-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-magic-knight-rayearth-2026",
+     "title": "魔法騎士レイアース (2026)",
+     "tier": "B",
+     "rank": null,
+     "meta": "E&H Production／マンガ原作",
+     "comment": "AniList平均70点・人気43位",
+     "url": "https://rayearth-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-mahou-no-shimai-luluttolilly-part-2",
+     "title": "魔法の姉妹ルルットリリィ 第2クール",
+     "tier": "B",
+     "rank": null,
+     "meta": "Studio Pierrot／オリジナル",
+     "comment": "AniList平均70点・人気66位",
+     "url": "https://www.luluttolilly.com/"
+    },
+    {
+     "id": "anime-2026fall-kikansha-no-mahou-wa-tokubetsu-desu-2nd-season",
+     "title": "帰還者の魔法は特別です 第2期",
+     "tier": "B",
+     "rank": null,
+     "meta": "Arvo Animation",
+     "comment": "AniList平均69点・人気15位",
+     "url": "https://returners-magic.com/"
+    },
+    {
+     "id": "anime-2026fall-mezametara-saikyou-soubi-to-uchuusen-mochi-datta",
+     "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+     "tier": "B",
+     "rank": null,
+     "meta": "studio A-CAT／ラノベ原作",
+     "comment": "AniList平均69点・人気17位",
+     "url": "https://saikyosoubi.com/"
+    },
+    {
+     "id": "anime-2026fall-magical-explorer-eroge-no-yuujin-chara-ni-tensei",
+     "title": "マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる",
+     "tier": "B",
+     "rank": null,
+     "meta": "WHITE FOX／ラノベ原作",
+     "comment": "AniList平均69点・人気21位",
+     "url": "https://majieku.com/"
+    },
+    {
+     "id": "anime-2026fall-psy-en",
+     "title": "PSYREN -サイレン-",
+     "tier": "B",
+     "rank": null,
+     "meta": "Satelight／マンガ原作",
+     "comment": "AniList平均69点・人気29位",
+     "url": "https://psyren-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-shuiro-no-kamen",
+     "title": "朱色の仮面",
+     "tier": "C",
+     "rank": null,
+     "meta": "100studio／マンガ原作",
+     "comment": "AniList平均68点・人気35位",
+     "url": "https://the-vermilion-mask.com/"
+    },
+    {
+     "id": "anime-2026fall-fx-senshi-kurumi-chan",
+     "title": "FX戦士くるみちゃん",
+     "tier": "C",
+     "rank": null,
+     "meta": "Passione／マンガ原作",
+     "comment": "AniList平均67点・人気34位",
+     "url": "https://fxkurumi-info.com/"
+    },
+    {
+     "id": "anime-2026fall-toaru-anbu-no-item",
+     "title": "とある暗部の少女共棲",
+     "tier": "C",
+     "rank": null,
+     "meta": "J.C.STAFF／ラノベ原作",
+     "comment": "AniList平均67点・人気37位",
+     "url": "https://toaru-project.com/item/"
+    },
+    {
+     "id": "anime-2026fall-yowaki-max-reijou-nano-ni-ratsuwan-konyakusha-sa",
+     "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+     "tier": "C",
+     "rank": null,
+     "meta": "Jumondou／ラノベ原作",
+     "comment": "AniList平均67点・人気40位",
+     "url": "https://yowaki-max-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-choujun-choujou-senpai",
+     "title": "超巡！超条先輩",
+     "tier": "C",
+     "rank": null,
+     "meta": "Arvo Animation／マンガ原作",
+     "comment": "AniList平均67点・人気49位",
+     "url": "https://chojun-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-shinja-zero-no-megami-sama-to-hajimeru-isekai-ko",
+     "title": "信者ゼロの女神サマと始める異世界攻略",
+     "tier": "C",
+     "rank": null,
+     "meta": "HORNETS／ラノベ原作",
+     "comment": "AniList平均66点・人気23位",
+     "url": "https://zero-believers-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
+     "title": "塩対応の佐藤さんが俺にだけ甘い",
+     "tier": "C",
+     "rank": null,
+     "meta": "Tezuka Productions／ラノベ原作",
+     "comment": "AniList平均66点・人気28位",
+     "url": "https://shioama-anime.com"
+    },
+    {
+     "id": "anime-2026fall-hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+     "title": "冰剣の魔術師が世界を統べるⅡ",
+     "tier": "C",
+     "rank": null,
+     "meta": "Zero-G／ラノベ原作",
+     "comment": "AniList平均66点・人気30位",
+     "url": "https://hyouken-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-cardfight-vanguard-divinez-unmei-seisen-hen",
+     "title": "カードファイト!! ヴァンガード Divinez 運命星戦編",
+     "tier": "C",
+     "rank": null,
+     "meta": "Kinema Citrus・Gift-o’-Animation・Studio JEMI／オリジナル",
+     "comment": "AniList平均66点・人気67位",
+     "url": "https://anime.cf-vanguard.com/vgd/"
+    },
+    {
+     "id": "anime-2026fall-oji-san-wa-kawaii-mono-ga-osuki",
+     "title": "おじさんはカワイイものがお好き。",
+     "tier": "C",
+     "rank": null,
+     "meta": "LIDENFILMS／マンガ原作",
+     "comment": "AniList平均65点・人気52位",
+     "url": "https://ojikawa.com/"
+    },
+    {
+     "id": "anime-2026fall-tensei-goblin-dakedo-shitsumon-aru",
+     "title": "転生ゴブリンだけど質問ある？",
+     "tier": "C",
+     "rank": null,
+     "meta": "BAKKKA／マンガ原作",
+     "comment": "AniList平均64点・人気26位",
+     "url": "https://tengobu-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-mahou-shoujo-ikusei-keikaku-restart",
+     "title": "魔法少女育成計画 restart",
+     "tier": "C",
+     "rank": null,
+     "meta": "SynergySP／ラノベ原作",
+     "comment": "AniList平均64点・人気50位",
+     "url": "https://mahoiku.com/anime/restart"
+    },
+    {
+     "id": "anime-2026fall-hotel-inhumans-2nd-season",
+     "title": "ホテル・インヒューマンズ 第2期",
+     "tier": "C",
+     "rank": null,
+     "meta": "Bridge／マンガ原作",
+     "comment": "AniList平均64点・人気59位",
+     "url": "https://hotel-inhumans.com/"
+    },
+    {
+     "id": "anime-2026fall-shin-tennis-no-ouji-sama-u-17-world-cup-kesshou",
+     "title": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+     "tier": "C",
+     "rank": null,
+     "meta": "M.S.C／マンガ原作",
+     "comment": "AniList平均64点・人気65位",
+     "url": "http://tenipuri.jp/u17/selection-match/"
+    },
+    {
+     "id": "anime-2026fall-kashita-maryoku-wa-revo-barai-de-kyousei-choushu",
+     "title": "貸した魔力は【リボ払い】で強制徴収",
+     "tier": "C",
+     "rank": null,
+     "meta": "SynergySP／マンガ原作",
+     "comment": "AniList平均62点・人気20位",
+     "url": "https://revo-anime.com"
+    },
+    {
+     "id": "anime-2026fall-tank-chair-sensha-isu",
+     "title": "TANK CHAIR-戦車椅子-",
+     "tier": "C",
+     "rank": null,
+     "meta": "POLYGON PICTURES／マンガ原作",
+     "comment": "AniList平均62点・人気45位",
+     "url": "https://www.tankchair-anime.com/en/index.php"
+    },
+    {
+     "id": "anime-2026fall-keroro-gunsou",
+     "title": "ケロロ軍曹☆",
+     "tier": "C",
+     "rank": null,
+     "meta": "Bandai Namco Pictures／マンガ原作",
+     "comment": "AniList平均62点・人気64位",
+     "url": "https://www.bn-pictures.co.jp/keroro-anime/tv/"
+    },
+    {
+     "id": "anime-2026fall-tetsuryou-meet-with-tetsudou-musume",
+     "title": "てつりょー！meet with 鉄道むすめ",
+     "tier": "C",
+     "rank": null,
+     "meta": "East Fish Studio",
+     "comment": "AniList平均61点・人気57位",
+     "url": "https://tetsuryo-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-aoki-denshou-welsh-shedar",
+     "title": "蒼き伝承 ウェルシュ&シェーダー",
+     "tier": "C",
+     "rank": null,
+     "meta": "Studio Massket／オリジナル",
+     "comment": "AniList平均60点・人気54位",
+     "url": "https://welshandshedar-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-duel-masters-lost-danzai-no-shounen",
+     "title": "Duel Masters LOST ～断罪の少年～",
+     "tier": "C",
+     "rank": null,
+     "meta": "J.C.STAFF・Shogakukan Music & Digital Entertainment／マンガ原作",
+     "comment": "AniList平均60点・人気68位",
+     "url": "https://www.shopro.co.jp/anime/duelmasters_lost/"
+    },
+    {
+     "id": "anime-2026fall-sirotan",
+     "title": "しろたん",
+     "tier": "C",
+     "rank": null,
+     "meta": "Lesprit",
+     "comment": "AniList平均59点・人気69位",
+     "url": "https://www.tv-asahi.co.jp/sirotan/"
+    },
+    {
+     "id": "anime-2026fall-zombie-sagashitemasu",
+     "title": "#ゾンビさがしてます",
+     "tier": "C",
+     "rank": null,
+     "meta": "Studio Comet／マンガ原作",
+     "comment": "AniList平均58点・人気42位",
+     "url": "https://zommasu.com/"
+    },
+    {
+     "id": "anime-2026fall-gensou-suikoden",
+     "title": "幻想水滸伝",
+     "tier": "C",
+     "rank": null,
+     "meta": "KONAMI animation／ゲーム原作",
+     "comment": "AniList平均57点・人気48位",
+     "url": "https://suikoden-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-petitcure-precure-fairies-season-4",
+     "title": "ぷちきゅあ～Precure Fairies～ シーズン4",
+     "tier": "C",
+     "rank": null,
+     "meta": "IKIF+／オリジナル",
+     "comment": "AniList平均56点・人気71位",
+     "url": "https://www.toei-anim.co.jp/petitcure/"
+    },
+    {
+     "id": "anime-2026fall-vertex-force",
+     "title": "バーテックスフォース",
+     "tier": "C",
+     "rank": null,
+     "meta": "Shogakukan Music & Digital Entertainment／オリジナル",
+     "comment": "AniList平均55点・人気55位",
+     "url": "https://vertexforce.jp/"
+    },
+    {
+     "id": "anime-2026fall-koneko-no-haitatsuin-uunyan-2026",
+     "title": "子猫の配達員うーにゃん (2026)",
+     "tier": "C",
+     "rank": null,
+     "meta": "Studio Nanahoshi／オリジナル",
+     "comment": "AniList平均54点・人気70位",
+     "url": "https://www.studio-nanahoshi.com/unyan-anime-ep01"
+    },
+    {
+     "id": "anime-2026fall-demons-crest",
+     "title": "デモンズ・クレスト",
+     "tier": "C",
+     "rank": null,
+     "meta": "Production I.G／ラノベ原作",
+     "comment": "AniList平均53点・人気41位",
+     "url": "https://demonscrest-anime.com/"
+    },
+    {
+     "id": "anime-2026fall-dark-machine-the-animation",
+     "title": "DARK MACHINE -The Animation-",
+     "tier": "C",
+     "rank": null,
+     "meta": "Production +h",
+     "comment": "AniList平均53点・人気61位",
+     "url": "https://www.fujitv.co.jp/darkmachine_anime/"
+    },
+    {
+     "id": "anime-2026fall-battle-spirits-re-zekkai-no-kuu",
+     "title": "Battle Spirits [Re] 絶界の空",
+     "tier": "C",
+     "rank": null,
+     "meta": "Bandai Namco Pictures",
+     "comment": "AniList平均53点・人気63位",
+     "url": "https://www.bn-pictures.co.jp/battlespirits/"
+    },
+    {
+     "id": "anime-2026fall-kyoufu-collector",
+     "title": "恐怖コレクター",
+     "tier": "C",
+     "rank": null,
+     "meta": "Studio Palette",
+     "comment": "AniList平均52点・人気51位",
+     "url": "https://www.nhk-character.com/chara/kyoufucollector"
+    },
+    {
+     "id": "anime-2026fall-juuou-mujin-dandivine",
+     "title": "獣王武神ダンデヴァイン",
+     "tier": "C",
+     "rank": null,
+     "meta": "LIDENFILMS・Kayac Animation",
+     "comment": "AniList平均50点・人気60位",
+     "url": "https://gattaishin.com/dandivine/"
+    },
+    {
+     "id": "anime-2026fall-ocha-ken-chobitto-monogatari",
+     "title": "お茶犬 ーちょびっとものがたりー",
+     "tier": "C",
+     "rank": null,
+     "meta": "ProTribe",
+     "comment": "AniList平均30点・人気72位",
+     "url": "https://www.ocha-ken.com/"
+    }
+   ]
+  },
+  {
+   "id": "anime-2026fall-hasha",
+   "category": "anime",
+   "title": "2026秋アニメ 覇権予想ランキング",
+   "kind": "ranking",
+   "note": "放送前に「今期なに観る？」を聞いた読者投票（840票）の男女合計Top10。",
+   "asOf": "2026-09-28",
+   "source": {
+    "name": "アニメイトタイムズ",
+    "url": "https://www.animatetimes.com/news/details.php?id=1790215357"
+   },
+   "items": [
+    {
+     "id": "anime-2026fall-kusuriya-no-hitorigoto-3rd-season",
+     "title": "薬屋のひとりごと 第3期",
+     "tier": null,
+     "rank": 1,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-koori-no-jouheki-2nd-season",
+     "title": "氷の城壁 第2期",
+     "tier": null,
+     "rank": 2,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-tokyo-revengers-santen-sensou-hen",
+     "title": "東京リベンジャーズ 三天戦争編",
+     "tier": null,
+     "rank": 3,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-ao-no-hako-season-2",
+     "title": "アオのハコ Season２",
+     "tier": null,
+     "rank": 4,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-tensei-kizoku-kantei-skill-de-nariagaru-3rd-seas",
+     "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+     "tier": null,
+     "rank": 5,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-watashi-no-shiawase-na-kekkon-tokubetsu",
+     "title": "わたしの幸せな結婚 特別篇",
+     "tier": null,
+     "rank": 6,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-hotaru-no-yomeiri",
+     "title": "ホタルの嫁入り",
+     "tier": null,
+     "rank": 7,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-tensei-shitara-ken-deshita-2nd-season",
+     "title": "転生したら剣でした 第2期",
+     "tier": null,
+     "rank": 8,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+     "title": "夜桜さんちの大作戦 第2期 第2クール",
+     "tier": null,
+     "rank": 9,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2026fall-tougen-anki-nikko-kegon-no-taki-hen",
+     "title": "桃源暗鬼 日光・華厳の滝編",
+     "tier": null,
+     "rank": 10,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "anime-2027winter-watch",
+   "category": "anime",
+   "title": "2027冬アニメ 注目作",
+   "kind": "ranking",
+   "note": "1月開始作のうち、AniListで放送前から注目度（ウォッチ登録数）が高い10本。",
+   "asOf": "2026-12-17",
+   "source": {
+    "name": "AniList",
+    "url": "https://anilist.co/search/anime?season=WINTER&year=2027"
+   },
+   "items": [
+    {
+     "id": "anime-2027winter-mashle-sanma-taisou-shinkakusha-saishuu-shiken-h",
+     "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+     "tier": null,
+     "rank": 1,
+     "meta": "A-1 Pictures／マンガ原作",
+     "comment": "",
+     "url": "https://mashle.pw/"
+    },
+    {
+     "id": "anime-2027winter-shangri-la-frontier-3rd-season",
+     "title": "シャングリラ・フロンティア 3rd season",
+     "tier": null,
+     "rank": 2,
+     "meta": "C2C／マンガ原作",
+     "comment": "",
+     "url": "https://anime.shangrilafrontier.com/"
+    },
+    {
+     "id": "anime-2027winter-ki-ni-natteru-hito-ga-otoko-ja-nakatta",
+     "title": "気になってる人が男じゃなかった",
+     "tier": null,
+     "rank": 3,
+     "meta": "CloverWorks／マンガ原作",
+     "comment": "",
+     "url": "https://kinioto-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-sakamoto-days-2nd-season",
+     "title": "SAKAMOTO DAYS 第2期",
+     "tier": null,
+     "rank": 4,
+     "meta": "TMS Entertainment／マンガ原作",
+     "comment": "",
+     "url": "https://sakamotodays.jp/"
+    },
+    {
+     "id": "anime-2027winter-the-one-piece",
+     "title": "THE ONE PIECE",
+     "tier": null,
+     "rank": 5,
+     "meta": "WIT STUDIO／マンガ原作",
+     "comment": "",
+     "url": "https://the-one-piece.net/"
+    },
+    {
+     "id": "anime-2027winter-sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tens",
+     "title": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
+     "tier": null,
+     "rank": 6,
+     "meta": "SILVER LINK.／ラノベ原作",
+     "comment": "",
+     "url": "https://ansatsu-kizoku.jp/"
+    },
+    {
+     "id": "anime-2027winter-sekiro-no-defeat",
+     "title": "SEKIRO: NO DEFEAT",
+     "tier": null,
+     "rank": 7,
+     "meta": "Qzil.la／ゲーム原作",
+     "comment": "",
+     "url": "https://sekiro-anime.jp/"
+    },
+    {
+     "id": "anime-2027winter-one-punch-man-3-part-2",
+     "title": "ワンパンマン 第3期第2クール",
+     "tier": null,
+     "rank": 8,
+     "meta": "J.C.STAFF／マンガ原作",
+     "comment": "",
+     "url": "https://onepunchman-anime.net/"
+    },
+    {
+     "id": "anime-2027winter-ookami-to-koushinryou-merchant-meets-the-wise-wo",
+     "title": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
+     "tier": null,
+     "rank": 9,
+     "meta": "Passione／ラノベ原作",
+     "comment": "",
+     "url": "https://spice-and-wolf.com/"
+    },
+    {
+     "id": "anime-2027winter-kakunaru-ue-wa",
+     "title": "描くなるうえは",
+     "tier": null,
+     "rank": 10,
+     "meta": "ROLL2／マンガ原作",
+     "comment": "",
+     "url": "https://kakunaru-anime.com/"
+    }
+   ]
+  },
+  {
+   "id": "manga-konomanga2027-otoko",
+   "category": "manga",
+   "title": "このマンガがすごい！2027 オトコ編 Top10",
+   "kind": "ranking",
+   "note": "公表済みの順位だけ番号付き。残りはTop10入りだが順位不明（全順位はガイドブック本誌）。",
+   "asOf": "2026-12-09",
+   "source": {
+    "name": "つぶログ（順位）／リアルサウンド（1位）",
+    "url": "https://uniquerui.com/tblog/konomanga-2027/"
+   },
+   "items": [
+    {
+     "id": "manga-999-goushitsu",
+     "title": "999号室",
+     "tier": null,
+     "rank": 1,
+     "meta": "南賀なん／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-wavers",
+     "title": "ウェイバーズ",
+     "tier": null,
+     "rank": 3,
+     "meta": "山本和音／KADOKAWA",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-maryokugare-no-dark-elf",
+     "title": "魔力枯れのダークエルフ",
+     "tier": null,
+     "rank": 6,
+     "meta": "板橋大祐／講談社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-okaeri-suiheisen",
+     "title": "おかえり水平線",
+     "tier": null,
+     "rank": null,
+     "meta": "渡部大羊／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-kanreki-hime",
+     "title": "還暦姫",
+     "tier": null,
+     "rank": null,
+     "meta": "奥浩哉／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-somewhen-hearts",
+     "title": "さむわんへるつ",
+     "tier": null,
+     "rank": null,
+     "meta": "ヤマノエイ／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-jikan-chouyaku-tensou-souchi",
+     "title": "時間跳躍式完全無劣化転送装置",
+     "tier": null,
+     "rank": null,
+     "meta": "山素／小学館クリエイティブ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-susume-shirohana-susumu",
+     "title": "進め！白鼻進",
+     "tier": null,
+     "rank": null,
+     "meta": "増村十七／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-hitoner",
+     "title": "ヒトナー",
+     "tier": null,
+     "rank": null,
+     "meta": "屋宜知宏／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-madoi-no-ikimono",
+     "title": "まどいのいきもの ―銀河生物観察記―",
+     "tier": null,
+     "rank": null,
+     "meta": "永田礼路／小学館",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "manga-konomanga2027-onna",
+   "category": "manga",
+   "title": "このマンガがすごい！2027 オンナ編 Top10",
+   "kind": "ranking",
+   "note": "公表済みの順位だけ番号付き。残りはTop10入りだが順位不明（全順位はガイドブック本誌）。",
+   "asOf": "2026-12-09",
+   "source": {
+    "name": "つぶログ（順位）／リアルサウンド（1位）",
+    "url": "https://uniquerui.com/tblog/konomanga-2027/"
+   },
+   "items": [
+    {
+     "id": "manga-talent",
+     "title": "Talent―タレント―",
+     "tier": null,
+     "rank": 1,
+     "meta": "よしながふみ／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-nora-no-inochi",
+     "title": "ノラのいのち",
+     "tier": null,
+     "rank": 5,
+     "meta": "胃下舌ミィ／マガジンハウス",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-mizu-no-jougi",
+     "title": "水の定規 夕暮宇宙船短編集",
+     "tier": null,
+     "rank": 6,
+     "meta": "夕暮宇宙船／マガジンハウス",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-nihao-oishii-tokyo-biyori",
+     "title": "ニーハオ、おいしい東京日和。",
+     "tier": null,
+     "rank": 10,
+     "meta": "ZON／リイド社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-aoki-balcanaria",
+     "title": "蒼きバルカナリア",
+     "tier": null,
+     "rank": null,
+     "meta": "ささきさ／秋田書店",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-koi-to-yobu-niwa-sasayaka",
+     "title": "恋と呼ぶにはささやかですが",
+     "tier": null,
+     "rank": null,
+     "meta": "萩原ダイスケ／スクウェア・エニックス",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-sukoshi-nagame-no-isshun",
+     "title": "少し長めの一瞬",
+     "tier": null,
+     "rank": null,
+     "meta": "熊倉献／東京創元社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-tomodachi-datta-hito",
+     "title": "友達だった人 絹田みや作品集",
+     "tier": null,
+     "rank": null,
+     "meta": "絹田みや／光文社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-fukushuu-ga-tarinai",
+     "title": "復讐が足りない",
+     "tier": null,
+     "rank": null,
+     "meta": "冬野梅子／講談社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-horeta-hareta-panda",
+     "title": "惚れたはれたパンダ",
+     "tier": null,
+     "rank": null,
+     "meta": "蟹沢ちひろ／講談社",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "manga-mangataisho2026",
+   "category": "manga",
+   "title": "マンガ大賞2026",
+   "kind": "ranking",
+   "note": "1位が大賞。二次選考ノミネート12作の最終順位。",
+   "asOf": "2026-03-26",
+   "source": {
+    "name": "KAI-YOU",
+    "url": "https://kai-you.net/article/94991"
+   },
+   "items": [
+    {
+     "id": "manga-hon-nara-uru-hodo",
+     "title": "本なら売るほど",
+     "tier": null,
+     "rank": 1,
+     "meta": "児島青",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-danmitsu",
+     "title": "「壇蜜」",
+     "tier": null,
+     "rank": 2,
+     "meta": "清野とおる",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-jashin-no-bentouya-san",
+     "title": "邪神の弁当屋さん",
+     "tier": null,
+     "rank": 3,
+     "meta": "イシコ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-okaeri-suiheisen",
+     "title": "おかえり水平線",
+     "tier": null,
+     "rank": 4,
+     "meta": "渡部大羊",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-tomodachi-datta-hito",
+     "title": "友達だった人 絹田みや作品集",
+     "tier": null,
+     "rank": 5,
+     "meta": "絹田みや",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-kaijuu-wo-kaibou-suru",
+     "title": "怪獣を解剖する",
+     "tier": null,
+     "rank": 6,
+     "meta": "サイトウマド",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-robou-no-fujii",
+     "title": "路傍のフジイ",
+     "tier": null,
+     "rank": 7,
+     "meta": "鍋倉夫",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-thank-you-pitch",
+     "title": "サンキューピッチ",
+     "tier": null,
+     "rank": 8,
+     "meta": "住吉九",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-riot",
+     "title": "RIOT",
+     "tier": null,
+     "rank": 9,
+     "meta": "塚田ゆうた",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-mao-no-ichi",
+     "title": "魔男のイチ",
+     "tier": null,
+     "rank": 10,
+     "meta": "宇佐崎しろ／西修",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-hitokui-mansion",
+     "title": "人喰いマンションと大家のメゾン",
+     "tier": null,
+     "rank": 11,
+     "meta": "田中空／あきま",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-imouto-wa-shitteiru",
+     "title": "妹は知っている",
+     "tier": null,
+     "rank": 12,
+     "meta": "",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "manga-tsugimanga2026-comics",
+   "category": "manga",
+   "title": "次にくるマンガ大賞2026 コミックス部門",
+   "kind": "ranking",
+   "note": "ユーザー投票で選ぶ「これから来る」作品。Top5。",
+   "asOf": "2026-09-16",
+   "source": {
+    "name": "ダ・ヴィンチWeb",
+    "url": "https://ddnavi.com/article/1435137/a/"
+   },
+   "items": [
+    {
+     "id": "manga-somewhen-hearts",
+     "title": "さむわんへるつ",
+     "tier": null,
+     "rank": 1,
+     "meta": "ヤマノエイ／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-futari-bus",
+     "title": "ふたりバス",
+     "tier": null,
+     "rank": 2,
+     "meta": "豊林サカネ／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-regista",
+     "title": "レジスタ！",
+     "tier": null,
+     "rank": 3,
+     "meta": "藤丸／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-parashoppers",
+     "title": "パラショッパーズ",
+     "tier": null,
+     "rank": 4,
+     "meta": "福地翼／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-silver-mountain",
+     "title": "シルバーマウンテン",
+     "tier": null,
+     "rank": 5,
+     "meta": "藤田和日郎／小学館",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "manga-tsugimanga2026-web",
+   "category": "manga",
+   "title": "次にくるマンガ大賞2026 Webマンガ部門",
+   "kind": "ranking",
+   "note": "Top5。",
+   "asOf": "2026-09-16",
+   "source": {
+    "name": "ダ・ヴィンチWeb",
+    "url": "https://ddnavi.com/article/1435137/a/"
+   },
+   "items": [
+    {
+     "id": "manga-okaeri-suiheisen",
+     "title": "おかえり水平線",
+     "tier": null,
+     "rank": 1,
+     "meta": "渡部大羊／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-hitoner",
+     "title": "ヒトナー",
+     "tier": null,
+     "rank": 2,
+     "meta": "屋宜知宏／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-haimiya-senpai",
+     "title": "灰宮先輩は怖くてかわいい",
+     "tier": null,
+     "rank": 3,
+     "meta": "神山すむ／スクウェア・エニックス",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-otona-taisen",
+     "title": "大人大戦",
+     "tier": null,
+     "rank": 4,
+     "meta": "かっぴー／都築真佐秋／集英社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "manga-toshidensetsu-senpai",
+     "title": "都市伝説先輩",
+     "tier": null,
+     "rank": 5,
+     "meta": "平岡一輝／集英社",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "novel-hontai2026",
+   "category": "novel",
+   "title": "2026年本屋大賞",
+   "kind": "ranking",
+   "note": "1位が大賞。ノミネート10作の最終順位。",
+   "asOf": "2026-04-09",
+   "source": {
+    "name": "本屋大賞 公式",
+    "url": "https://www.hontai.or.jp/history/hontai2026.html"
+   },
+   "items": [
+    {
+     "id": "novel-in-the-megachurch",
+     "title": "イン・ザ・メガチャーチ",
+     "tier": null,
+     "rank": 1,
+     "meta": "朝井リョウ／日経BP",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-jukushi",
+     "title": "熟柿",
+     "tier": null,
+     "rank": 2,
+     "meta": "佐藤正午／KADOKAWA",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-prize",
+     "title": "PRIZE―プライズ―",
+     "tier": null,
+     "rank": 3,
+     "meta": "村山由佳／文藝春秋",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-epicurus-no-shohousen",
+     "title": "エピクロスの処方箋",
+     "tier": null,
+     "rank": 4,
+     "meta": "夏川草介／水鈴社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-gyousei",
+     "title": "暁星",
+     "tier": null,
+     "rank": 5,
+     "meta": "湊かなえ／双葉社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-koroshiya-no-eigyoujutsu",
+     "title": "殺し屋の営業術",
+     "tier": null,
+     "rank": 6,
+     "meta": "野宮有／講談社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-arika",
+     "title": "ありか",
+     "tier": null,
+     "rank": 7,
+     "meta": "瀬尾まいこ／水鈴社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-tantei-koishi",
+     "title": "探偵小石は恋しない",
+     "tier": null,
+     "rank": 8,
+     "meta": "森バジル／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-ushinawareta-kao",
+     "title": "失われた貌",
+     "tier": null,
+     "rank": 9,
+     "meta": "櫻田智也／新潮社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-sayonara-jabberwock",
+     "title": "さよならジャバウォック",
+     "tier": null,
+     "rank": 10,
+     "meta": "伊坂幸太郎／双葉社",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "novel-konomys2027",
+   "category": "novel",
+   "title": "このミステリーがすごい！2027年版 国内編",
+   "kind": "ranking",
+   "note": "Top10。",
+   "asOf": "2026-12-04",
+   "source": {
+    "name": "ブックシリーズ",
+    "url": "https://www.bookseries.jp/mystery_novel/amazing-mystery2027"
+   },
+   "items": [
+    {
+     "id": "novel-sekkyuujou-satsujin-jiken",
+     "title": "「石球城」殺人事件",
+     "tier": null,
+     "rank": 1,
+     "meta": "北山猛邦／講談社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-eien-no-kioku",
+     "title": "永遠の記憶",
+     "tier": null,
+     "rank": 2,
+     "meta": "東野圭吾／文藝春秋",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-fire-dome",
+     "title": "ファイアドーム",
+     "tier": null,
+     "rank": 3,
+     "meta": "辻村深月／小学館",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-gekka-no-ban",
+     "title": "月下の盤",
+     "tier": null,
+     "rank": 4,
+     "meta": "睦月準也",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-kiryuu-keisatsu-shikkoku-shakai",
+     "title": "機龍警察 漆黒社会",
+     "tier": null,
+     "rank": 5,
+     "meta": "月村了衛／早川書房",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-zanka",
+     "title": "残火",
+     "tier": null,
+     "rank": 6,
+     "meta": "辻堂ゆめ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-tate-to-hoko",
+     "title": "盾と矛",
+     "tier": null,
+     "rank": 7,
+     "meta": "方丈貴恵／KADOKAWA",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-rakuen",
+     "title": "楽園",
+     "tier": null,
+     "rank": 8,
+     "meta": "夕木春央／講談社",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-bokura-ga-yuuyami-wo-umeta-basho",
+     "title": "ぼくらが夕闇を埋めた場所",
+     "tier": null,
+     "rank": 9,
+     "meta": "松樹凛",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "novel-zouhan-yuuri",
+     "title": "造反有理 文革楼の殺人",
+     "tier": null,
+     "rank": 10,
+     "meta": "稲羽白菟",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "movie-2026-boxoffice",
+   "category": "movie",
+   "title": "2026年度 国内興行収入 Top10",
+   "kind": "ranking",
+   "note": "年度集計（2025年12月〜2026年11月公開作）。数字は公表値、「約」は集計サイトの概算。12月公開のVIVANT等は2027年度扱い。",
+   "asOf": "2026-12-01",
+   "source": {
+    "name": "シネマデータラボ",
+    "url": "https://cinemadatalab.com/articles/column-2026-boxoffice-ranking-2026-11-14/"
+   },
+   "items": [
+    {
+     "id": "movie-chiikawa-ningyo-no-shima",
+     "title": "映画ちいかわ 人魚の島のひみつ",
+     "tier": null,
+     "rank": 1,
+     "meta": "192.0億円（11/29時点）",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-zootopia-2",
+     "title": "ズートピア2",
+     "tier": null,
+     "rank": 2,
+     "meta": "157.1億円",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-conan-highway-no-datenshi",
+     "title": "名探偵コナン ハイウェイの堕天使",
+     "tier": null,
+     "rank": 3,
+     "meta": "137.0億円",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-toy-story-5",
+     "title": "トイ・ストーリー5",
+     "tier": null,
+     "rank": 4,
+     "meta": "130.4億円",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-kingdom-tamashii-no-kessen",
+     "title": "キングダム 魂の決戦",
+     "tier": null,
+     "rank": 5,
+     "meta": "約64億円",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-godzilla-minus-zero-zero",
+     "title": "ゴジラ-0.0",
+     "tier": null,
+     "rank": 6,
+     "meta": "59.0億円（11/29時点）",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-spider-man-brand-new-day",
+     "title": "スパイダーマン：ブランド・ニュー・デイ",
+     "tier": null,
+     "rank": 7,
+     "meta": "約58.5億円",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-mama-ga-mou-kono-sekai-ni",
+     "title": "ママがもうこの世界にいなくても 私の命の日記",
+     "tier": null,
+     "rank": 8,
+     "meta": "44.0億円超",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-odoru-daisousasen-new",
+     "title": "踊る大捜査線 N.E.W.",
+     "tier": null,
+     "rank": 9,
+     "meta": "35.2億円",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-nanji-hoshi-no-gotoku",
+     "title": "汝、星のごとく",
+     "tier": null,
+     "rank": 10,
+     "meta": "20億円超",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "movie-2026h2-picks",
+   "category": "movie",
+   "title": "下半期の話題作",
+   "kind": "list",
+   "note": "7〜12月公開作から、アニメ映画中心に。",
+   "asOf": "2026-12-14",
+   "source": {
+    "name": "映画.com 国内映画ランキング",
+    "url": "https://eiga.com/news/20261207/20/"
+   },
+   "items": [
+    {
+     "id": "movie-chiikawa-ningyo-no-shima",
+     "title": "映画ちいかわ 人魚の島のひみつ",
+     "tier": null,
+     "rank": null,
+     "meta": "7/24公開・アニメ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-toy-story-5",
+     "title": "トイ・ストーリー5",
+     "tier": null,
+     "rank": null,
+     "meta": "7月公開・アニメ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-godzilla-minus-zero-zero",
+     "title": "ゴジラ-0.0",
+     "tier": null,
+     "rank": null,
+     "meta": "11/3公開",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-votoms-hexe",
+     "title": "装甲騎兵ボトムズ 灰色の魔女（ヘクセ）",
+     "tier": null,
+     "rank": null,
+     "meta": "11月公開・アニメ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-vivant",
+     "title": "VIVANT",
+     "tier": null,
+     "rank": null,
+     "meta": "12/4公開・初週で首位",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-billy-to-mahou-no-hajimari",
+     "title": "ビリーと魔法のはじまり",
+     "tier": null,
+     "rank": null,
+     "meta": "12/4公開・ディズニーアニメ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-kusuriya-boukihi-no-hihou",
+     "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+     "tier": null,
+     "rank": null,
+     "meta": "12/11公開・アニメ",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "game-tga2026-goty",
+   "category": "game",
+   "title": "The Game Awards 2026 GOTY",
+   "kind": "ranking",
+   "note": "12/10（現地）発表。1番が受賞、ほかはノミネート（順不同）。",
+   "asOf": "2026-12-10",
+   "source": {
+    "name": "Wikipedia（The Game Awards 2026）",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   },
+   "items": [
+    {
+     "id": "game-gta6",
+     "title": "Grand Theft Auto VI",
+     "tier": null,
+     "rank": 1,
+     "meta": "Rockstar Games／受賞（8部門）",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-007-first-light",
+     "title": "007 First Light",
+     "tier": null,
+     "rank": null,
+     "meta": "IO Interactive",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-control-resonant",
+     "title": "Control Resonant",
+     "tier": null,
+     "rank": null,
+     "meta": "Remedy Entertainment",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-zelda-ocarina-of-time",
+     "title": "ゼルダの伝説 時のオカリナ（2026）",
+     "tier": null,
+     "rank": null,
+     "meta": "Nintendo",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-phantom-blade-zero",
+     "title": "Phantom Blade Zero",
+     "tier": null,
+     "rank": null,
+     "meta": "S-Game",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-resident-evil-requiem",
+     "title": "バイオハザード レクイエム",
+     "tier": null,
+     "rank": null,
+     "meta": "Capcom",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  }
+ ]
+}
