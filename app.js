@@ -333,23 +333,23 @@ async function openTrends() {
 }
 
 async function loadSeen() {
-  if (!pass || !seenOk || seenBusy || $('#p-trend').hidden) return;
+  if (!pass || !seenOk || seenBusy || ($('#p-trend').hidden && $('#p-up').hidden)) return;
   try {
     const d = await rpc('oshi_get_seen');
     if (seenBusy) return;   // 押している最中に古い結果で上書きしない
     const before = JSON.stringify(seen);
     seen = d || []; seenLoaded = true;
-    if (JSON.stringify(seen) !== before) renderTrends();
+    if (JSON.stringify(seen) !== before) renderSeen();
   } catch (e) {
     if (e instanceof BadPass) lock('合言葉が変わったようです。もう一度入れてください。');
-    else if (/oshi_get_seen|function|404/i.test(e.message)) { seenOk = false; renderTrends(); }   // SQL未実行
+    else if (/oshi_get_seen|function|404/i.test(e.message)) { seenOk = false; renderSeen(); }   // SQL未実行
   }
 }
 
 async function toggleSeen(id) {
   const on = !iSaw(id);
   seen = on ? [...seen, { item_id: id, nick }] : seen.filter(x => !(x.item_id === id && x.nick === nick));
-  renderTrends();
+  renderSeen();
   seenBusy++;
   try { await rpc('oshi_toggle_seen', { p_item_id: id, p_nick: nick, p_on: on }); }
   catch (e) {
@@ -358,6 +358,9 @@ async function toggleSeen(id) {
   } finally { seenBusy--; }
   if (!seenBusy) loadSeen();
 }
+
+// seen は「見た」と「気になる」（item_id が want- で始まる）の両方を持つ。開いている方のタブだけ描き直す
+function renderSeen() { renderTrends(); renderUpcoming(); }
 
 function seenBtn(id, cat) {
   if (!seenOk) return '';
@@ -465,7 +468,7 @@ const UCATS = [['all', '全部'], ['anime', 'アニメ'], ['movie', '映画'], [
 const EXPECTS = ['本命', '注目', 'ダークホース', 'その他'];
 const EXP_CLS = { '本命': 'e-1', '注目': 'e-2', 'ダークホース': 'e-3', 'その他': 'e-4' };
 const SOON_DAYS = 30, SOON_MAX = 8;
-let up = null, upErr = false, ucat = store.get('oshi.ucat') || 'all', uOpen = null, uMore = {};
+let up = null, upErr = false, ucat = store.get('oshi.ucat') || 'all', usort = 'all', uOpen = null, uMore = {};
 
 // 端末の日付（YYYY-MM-DD）と、日付どうしの日数差
 const todayIso = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -481,14 +484,58 @@ async function openUpcoming() {
     } catch { upErr = true; }
   }
   renderUpcoming();
+  loadSeen();
+}
+
+// 「気になる」（フェーズD）：既存の seen に item_id = "want-" + 作品ID で記録する
+const WANT = 'want-';
+const wantBy = id => seenBy(WANT + id);
+const iWant = id => iSaw(WANT + id);
+
+function wantBtn(id) {
+  if (!seenOk) return '';
+  const n = wantBy(id).length, me = iWant(id);
+  return `<button class="btn sm seen want${me ? ' on' : ''}" data-want="${esc(id)}" aria-pressed="${me}">気になる${me ? ' ✓' : ''}<b>${n || ''}</b></button>`;
+}
+
+function uArrange(items) {
+  if (!seenOk) return items;
+  let list = items;
+  if (usort === 'mine') list = list.filter(it => iWant(it.id));
+  if (usort === 'popular') list = [...list].sort((a, b) => wantBy(b.id).length - wantBy(a.id).length);
+  return list;
+}
+
+function uSummaryHtml() {
+  if (!seenOk || !seenLoaded || !up) return '';
+  const info = {};
+  for (const s of up.sections) for (const it of s.items) if (!info[it.id]) info[it.id] = it.title;
+  const count = {};
+  let mineN = 0;
+  for (const x of seen) {
+    if (!x.item_id.startsWith(WANT)) continue;
+    const id = x.item_id.slice(WANT.length);
+    if (!info[id]) continue;
+    count[id] = (count[id] || 0) + 1;
+    if (x.nick === nick) mineN++;
+  }
+  const top = Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  return `<div class="tsum">
+    <div class="tsum-me"><b>${esc(nick)}</b>さんの気になる：${mineN}本</div>
+    ${top.length ? `<div class="tsum-h">会で一番気になられてる Top5</div><ol class="tsum-top">${top.map(([id, n]) =>
+      `<li><span>${esc(info[id])}</span><b>${n}人</b></li>`).join('')}</ol>`
+      : '<div class="tsum-h">まだ誰も押していません。気になる作品を押してみてください。</div>'}
+  </div>`;
 }
 
 function uDetail(it) {
+  const who = wantBy(it.id);
   return `<div class="tdetail">
     <div class="ttl">${esc(it.title)}</div>
     <div class="meta">${esc([it.dateLabel, it.meta].filter(Boolean).join('／'))}</div>
     ${it.comment ? `<p class="note">${esc(it.comment)}</p>` : ''}
     ${okUrl(it.url) ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">公式・作品ページ ↗</a>` : ''}
+    ${seenOk ? `<div class="who">気になる ${who.length}人${names(who)}</div><div class="acts">${wantBtn(it.id)}</div>` : ''}
   </div>`;
 }
 
@@ -517,32 +564,38 @@ function soonHtml(secs) {
 function expectHtml(s) {
   const key = it => `${s.id}:${it.id}`;
   const rows = EXPECTS.map(e => {
-    const its = s.items.filter(it => it.expect === e);
+    const its = uArrange(s.items).filter(it => it.expect === e);
     if (!its.length) return '';
-    const fold = e === 'その他' && !uMore[s.id];
+    const fold = e === 'その他' && !uMore[s.id] && usort !== 'mine';
     const open = its.find(it => key(it) === uOpen);
     const chips = fold
       ? `<button class="tchip more" data-umore="${esc(s.id)}" aria-expanded="false">${its.length}本を表示 ▼</button>`
-      : its.map(it => `<button class="tchip${key(it) === uOpen ? ' open' : ''}" data-uitem="${esc(key(it))}" aria-expanded="${key(it) === uOpen}">${esc(it.title)}</button>`).join('')
-        + (e === 'その他' ? `<button class="tchip more" data-umore="${esc(s.id)}" aria-expanded="true">たたむ ▲</button>` : '');
+      : its.map(it => {
+          const n = seenOk ? wantBy(it.id).length : 0;
+          return `<button class="tchip${seenOk && iWant(it.id) ? ' me' : ''}${key(it) === uOpen ? ' open' : ''}" data-uitem="${esc(key(it))}" aria-expanded="${key(it) === uOpen}">${esc(it.title)}${n ? `<b>${n}</b>` : ''}</button>`;
+        }).join('')
+        + (e === 'その他' && usort !== 'mine' ? `<button class="tchip more" data-umore="${esc(s.id)}" aria-expanded="true">たたむ ▲</button>` : '');
     return `<div class="trow"><div class="tlab ulab ${EXP_CLS[e]}">${e === 'ダークホース' ? 'ダーク<br>ホース' : e}</div><div class="tchips">${chips}</div></div>${open ? uDetail(open) : ''}`;
   }).join('');
-  return `<div class="tier">${rows}</div>`;
+  return rows ? `<div class="tier">${rows}</div>` : '<div class="empty sm">該当なし</div>';
 }
 
 function itemRow(s, it, showDate) {
   const key = `${s.id}:${it.id}`;
-  return `<li><button class="rbody" data-uitem="${esc(key)}" aria-expanded="${key === uOpen}">
+  return `<li class="${seenOk && iWant(it.id) ? 'me' : ''}"><button class="rbody" data-uitem="${esc(key)}" aria-expanded="${key === uOpen}">
       ${showDate ? `<span class="udate">${esc(it.dateLabel)}</span>` : ''}
       <span class="rtx"><span class="rt">${esc(it.title)}</span><span class="rm">${esc([showDate ? '' : it.dateLabel, it.meta].filter(Boolean).join('／'))}</span></span>
-    </button>${key === uOpen ? uDetail(it) : ''}</li>`;
+    </button>${wantBtn(it.id)}${key === uOpen ? uDetail(it) : ''}</li>`;
 }
 
 // 公開日順：月ごとの見出し。日付のないものは「時期未定」にまとめる
 function scheduleHtml(s) {
+  const items = uArrange(s.items);
+  if (!items.length) return '<div class="empty sm">該当なし</div>';
+  if (usort === 'popular') return `<ol class="rank">${items.map(it => itemRow(s, it, true)).join('')}</ol>`;   // 気になる順は月で分けない
   const groups = [], byKey = {};
   let lastYear = null;
-  for (const it of s.items) {
+  for (const it of items) {
     let k, label;
     if (it.date) {
       const [y, m] = it.date.split('-').map(Number);
@@ -556,6 +609,11 @@ function scheduleHtml(s) {
     <ol class="rank">${g.items.map(it => itemRow(s, it, !!it.date)).join('')}</ol>`).join('');
 }
 
+function listHtml(s) {
+  const items = uArrange(s.items);
+  return items.length ? `<ol class="rank">${items.map(it => itemRow(s, it, false)).join('')}</ol>` : '<div class="empty sm">該当なし</div>';
+}
+
 function renderUpcoming() {
   if ($('#p-up').hidden) return;
   if (upErr) { $('#up-body').innerHTML = '<div class="empty">期待の新作を読み込めませんでした。通信を確認して開き直してください。</div>'; return; }
@@ -563,19 +621,25 @@ function renderUpcoming() {
   if (!UCATS.some(([k]) => k === ucat)) ucat = 'all';
   $('#up-head').textContent = `${up.period}（${mdDate(up.asOf)}時点）`;
   $('#up-cats').innerHTML = UCATS.map(([k, l]) => `<button class="btn${k === ucat ? ' on' : ''}" data-ucat="${k}">${l}</button>`).join('');
+  $('#up-sorts').hidden = !seenOk;
+  $('#up-sorts').innerHTML = [['all', '全部'], ['popular', '気になる順'], ['mine', '自分の気になる']]
+    .map(([k, l]) => `<button class="btn sm${k === usort ? ' on' : ''}" data-usort="${k}">${l}</button>`).join('');
+  $('#up-sum').innerHTML = uSummaryHtml();
   const secs = up.sections.filter(s => ucatOk(s, ucat));
-  $('#up-soon').innerHTML = soonHtml(secs);
+  $('#up-soon').innerHTML = usort === 'all' ? soonHtml(secs) : '';
   $('#up-body').innerHTML = secs.map(s => `<section class="tsec">
       <h3>${esc(s.title)}</h3>
       <div class="tsrc">${okUrl(s.source.url) ? `<a href="${esc(s.source.url)}" target="_blank" rel="noopener">出典：${esc(s.source.name)} ↗</a>` : ''}<span>${mdDate(s.asOf)}時点</span></div>
       ${s.note ? `<p class="hint">${esc(s.note)}</p>` : ''}
       ${s.kind === 'expect' ? expectHtml(s) : s.kind === 'schedule' ? scheduleHtml(s)
-        : `<ol class="rank">${s.items.map(it => itemRow(s, it, false)).join('')}</ol>`}
+        : listHtml(s)}
     </section>`).join('') || '<div class="empty">このカテゴリはまだありません。</div>';
 }
 
 function upClick(t) {
   if (t.dataset.ucat) { ucat = t.dataset.ucat; store.set('oshi.ucat', ucat); uOpen = null; renderUpcoming(); return true; }
+  if (t.dataset.usort) { usort = t.dataset.usort; renderUpcoming(); return true; }
+  if (t.dataset.want) { toggleSeen(WANT + t.dataset.want); return true; }
   if (t.dataset.umore) { uMore[t.dataset.umore] = !uMore[t.dataset.umore]; renderUpcoming(); return true; }
   if (t.dataset.uitem) { uOpen = uOpen === t.dataset.uitem ? null : t.dataset.uitem; renderUpcoming(); return true; }
   return false;
