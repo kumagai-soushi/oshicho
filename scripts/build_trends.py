@@ -1,7 +1,8 @@
 """data/raw/ の AniList データと、下に手で書いたセクションから data/trends.json を作る。
 
 使い方:  python scripts/build_trends.py
-  先に  python scripts/fetch_anime.py FALL 2026 / WINTER 2027  を実行しておく。
+  先に  python scripts/fetch_anime.py FALL 2026  を実行しておく。
+  （2027冬アニメは「期待の新作」タブへ移した → build_upcoming.py）
 
 方針（TRENDS_PLAN.md）
   * 出典URLが確認できたものだけ載せる。順位が分からないものは rank=None（推測で埋めない）
@@ -98,19 +99,6 @@ def fall_tier():
     return raw["fetched"], items, by_title
 
 
-def winter_list():
-    raw = json.loads((RAW / "anime_2027winter.json").read_text(encoding="utf-8"))
-    ms = [m for m in raw["media"] if m.get("countryOfOrigin") == "JP"][:10]
-    return raw["fetched"], [{
-        "id": anime_id("anime-2027winter", m),
-        "title": m["title"]["native"],
-        "tier": None, "rank": i + 1,
-        "meta": anime_meta(m),
-        "comment": "",
-        "url": official(m),
-    } for i, m in enumerate(ms)]
-
-
 def items(prefix, rows, ranked=True):
     """rows: (slug, title, meta[, rank]) のタプル"""
     out = []
@@ -124,7 +112,6 @@ def items(prefix, rows, ranked=True):
 
 def main():
     fall_fetched, tier_items, fall_ids = fall_tier()
-    winter_fetched, winter_items = winter_list()
 
     # 秋アニメ 覇権予想（放送前の読者投票）。ティア表と同じ作品は同じ id にする
     hasha = ["薬屋のひとりごと 第3期", "氷の城壁 第2期", "東京リベンジャーズ 三天戦争編", "アオのハコ Season２",
@@ -149,13 +136,6 @@ def main():
             "asOf": "2026-09-28",
             "source": {"name": "アニメイトタイムズ", "url": "https://www.animatetimes.com/news/details.php?id=1790215357"},
             "items": hasha_items,
-        },
-        {
-            "id": "anime-2027winter-watch", "category": "anime", "title": "2027冬アニメ 注目作", "kind": "ranking",
-            "note": "1月開始作のうち、AniListで放送前から注目度（ウォッチ登録数）が高い10本。",
-            "asOf": winter_fetched,
-            "source": {"name": "AniList", "url": "https://anilist.co/search/anime?season=WINTER&year=2027"},
-            "items": winter_items,
         },
         {
             "id": "manga-konomanga2027-otoko", "category": "manga", "title": "このマンガがすごい！2027 オトコ編 Top10",

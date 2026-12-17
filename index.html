@@ -27,6 +27,7 @@
   <nav class="tabs" role="tablist">
     <button class="tab on" role="tab" aria-selected="true" data-tab="oshi">推し帳</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="trend">トレンド</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="up">期待の新作</button>
   </nav>
 
   <div id="p-oshi">
@@ -44,6 +45,14 @@
       <div class="bar" id="tr-sorts" hidden></div>
       <div id="tr-sum"></div>
       <div id="tr-body"><div class="empty">読み込み中…</div></div>
+    </section>
+  </div>
+
+  <div id="p-up" hidden>
+    <section class="hw"><h2 id="up-head">期待の新作</h2>
+      <div class="bar" id="up-cats"></div>
+      <div id="up-soon"></div>
+      <div id="up-body"><div class="empty">読み込み中…</div></div>
     </section>
   </div>
 </main>

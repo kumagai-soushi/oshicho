@@ -225,6 +225,7 @@ document.addEventListener('click', e => {
   if (t.dataset.filter) { filter = t.dataset.filter; render(); return; }
   if (t.dataset.sort) { sort = t.dataset.sort; render(); return; }
   if (trendClick(t)) return;
+  if (upClick(t)) return;
 
   const act = t.dataset.act, id = t.dataset.id; if (!act) return;
   const w = works.find(x => x.id === id); if (!w) return;
@@ -260,9 +261,11 @@ function switchTab(tab) {
   });
   $('#p-oshi').hidden = tab !== 'oshi';
   $('#p-trend').hidden = tab !== 'trend';
+  $('#p-up').hidden = tab !== 'up';
   $('#fab').hidden = tab !== 'oshi' || !$('#gate').hidden;
   store.set('oshi.tab', tab);
   if (tab === 'trend') openTrends();
+  if (tab === 'up') openUpcoming();
 }
 
 $('#gear').onclick = openSet;
@@ -455,6 +458,129 @@ function trendClick(t) {
   return false;
 }
 
+// ---------------------------------------------------------
+// 期待の新作タブ（data/upcoming.json）
+// ---------------------------------------------------------
+const UCATS = [['all', '全部'], ['anime', 'アニメ'], ['movie', '映画'], ['other', 'その他']];
+const EXPECTS = ['本命', '注目', 'ダークホース', 'その他'];
+const EXP_CLS = { '本命': 'e-1', '注目': 'e-2', 'ダークホース': 'e-3', 'その他': 'e-4' };
+const SOON_DAYS = 30, SOON_MAX = 8;
+let up = null, upErr = false, ucat = store.get('oshi.ucat') || 'all', uOpen = null, uMore = {};
+
+// 端末の日付（YYYY-MM-DD）と、日付どうしの日数差
+const todayIso = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const dayDiff = (a, b) => Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 86400000);
+const ucatOk = (s, c) => c === 'all' || (c === 'other' ? !['anime', 'movie'].includes(s.category) : s.category === c);
+
+async function openUpcoming() {
+  if (!up && !upErr) {
+    try {
+      const r = await fetch('data/upcoming.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error(r.status);
+      up = await r.json();
+    } catch { upErr = true; }
+  }
+  renderUpcoming();
+}
+
+function uDetail(it) {
+  return `<div class="tdetail">
+    <div class="ttl">${esc(it.title)}</div>
+    <div class="meta">${esc([it.dateLabel, it.meta].filter(Boolean).join('／'))}</div>
+    ${it.comment ? `<p class="note">${esc(it.comment)}</p>` : ''}
+    ${okUrl(it.url) ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">公式・作品ページ ↗</a>` : ''}
+  </div>`;
+}
+
+function soonHtml(secs) {
+  const today = todayIso(), seenIds = new Set(), list = [];
+  for (const s of secs) for (const it of s.items) {
+    if (!it.date || seenIds.has(it.id) || it.expect === 'その他') continue;   // 冬アニメは期待度つきだけ
+    const n = dayDiff(today, it.date);
+    if (n < 0 || n > SOON_DAYS) continue;
+    seenIds.add(it.id); list.push({ it, n, s });
+  }
+  list.sort((a, b) => a.n - b.n || (a.it.title < b.it.title ? -1 : 1));
+  if (!list.length) return '';
+  const key = x => `soon:${x.it.id}`;
+  return `<section class="tsec"><h3>もうすぐ公開</h3>
+    <p class="hint">今日から${SOON_DAYS}日以内に始まるもの（日付順・最大${SOON_MAX}件。冬アニメは本命〜ダークホースのみ）</p>
+    <ol class="rank soon">${list.slice(0, SOON_MAX).map(x => `<li>
+      <button class="rbody" data-uitem="${esc(key(x))}" aria-expanded="${key(x) === uOpen}">
+        <span class="udate">${esc(x.it.dateLabel)}</span>
+        <span class="rtx"><span class="rt">${esc(x.it.title)}</span><span class="rm">${esc(x.s.title)}</span></span>
+      </button><span class="cd${x.n <= 7 ? ' near' : ''}">${x.n === 0 ? '今日！' : `あと${x.n}日`}</span>
+      ${key(x) === uOpen ? uDetail(x.it) : ''}
+    </li>`).join('')}</ol></section>`;
+}
+
+function expectHtml(s) {
+  const key = it => `${s.id}:${it.id}`;
+  const rows = EXPECTS.map(e => {
+    const its = s.items.filter(it => it.expect === e);
+    if (!its.length) return '';
+    const fold = e === 'その他' && !uMore[s.id];
+    const open = its.find(it => key(it) === uOpen);
+    const chips = fold
+      ? `<button class="tchip more" data-umore="${esc(s.id)}" aria-expanded="false">${its.length}本を表示 ▼</button>`
+      : its.map(it => `<button class="tchip${key(it) === uOpen ? ' open' : ''}" data-uitem="${esc(key(it))}" aria-expanded="${key(it) === uOpen}">${esc(it.title)}</button>`).join('')
+        + (e === 'その他' ? `<button class="tchip more" data-umore="${esc(s.id)}" aria-expanded="true">たたむ ▲</button>` : '');
+    return `<div class="trow"><div class="tlab ulab ${EXP_CLS[e]}">${e === 'ダークホース' ? 'ダーク<br>ホース' : e}</div><div class="tchips">${chips}</div></div>${open ? uDetail(open) : ''}`;
+  }).join('');
+  return `<div class="tier">${rows}</div>`;
+}
+
+function itemRow(s, it, showDate) {
+  const key = `${s.id}:${it.id}`;
+  return `<li><button class="rbody" data-uitem="${esc(key)}" aria-expanded="${key === uOpen}">
+      ${showDate ? `<span class="udate">${esc(it.dateLabel)}</span>` : ''}
+      <span class="rtx"><span class="rt">${esc(it.title)}</span><span class="rm">${esc([showDate ? '' : it.dateLabel, it.meta].filter(Boolean).join('／'))}</span></span>
+    </button>${key === uOpen ? uDetail(it) : ''}</li>`;
+}
+
+// 公開日順：月ごとの見出し。日付のないものは「時期未定」にまとめる
+function scheduleHtml(s) {
+  const groups = [], byKey = {};
+  let lastYear = null;
+  for (const it of s.items) {
+    let k, label;
+    if (it.date) {
+      const [y, m] = it.date.split('-').map(Number);
+      k = `${y}-${m}`;
+      label = y !== lastYear ? `${y}年${m}月` : `${m}月`;
+    } else { k = 'tbd'; label = '時期未定'; }
+    if (!byKey[k]) { byKey[k] = { label, items: [] }; groups.push(byKey[k]); if (it.date) lastYear = Number(it.date.slice(0, 4)); }
+    byKey[k].items.push(it);
+  }
+  return groups.map(g => `<div class="umonth">${esc(g.label)}</div>
+    <ol class="rank">${g.items.map(it => itemRow(s, it, !!it.date)).join('')}</ol>`).join('');
+}
+
+function renderUpcoming() {
+  if ($('#p-up').hidden) return;
+  if (upErr) { $('#up-body').innerHTML = '<div class="empty">期待の新作を読み込めませんでした。通信を確認して開き直してください。</div>'; return; }
+  if (!up) return;
+  if (!UCATS.some(([k]) => k === ucat)) ucat = 'all';
+  $('#up-head').textContent = `${up.period}（${mdDate(up.asOf)}時点）`;
+  $('#up-cats').innerHTML = UCATS.map(([k, l]) => `<button class="btn${k === ucat ? ' on' : ''}" data-ucat="${k}">${l}</button>`).join('');
+  const secs = up.sections.filter(s => ucatOk(s, ucat));
+  $('#up-soon').innerHTML = soonHtml(secs);
+  $('#up-body').innerHTML = secs.map(s => `<section class="tsec">
+      <h3>${esc(s.title)}</h3>
+      <div class="tsrc">${okUrl(s.source.url) ? `<a href="${esc(s.source.url)}" target="_blank" rel="noopener">出典：${esc(s.source.name)} ↗</a>` : ''}<span>${mdDate(s.asOf)}時点</span></div>
+      ${s.note ? `<p class="hint">${esc(s.note)}</p>` : ''}
+      ${s.kind === 'expect' ? expectHtml(s) : s.kind === 'schedule' ? scheduleHtml(s)
+        : `<ol class="rank">${s.items.map(it => itemRow(s, it, false)).join('')}</ol>`}
+    </section>`).join('') || '<div class="empty">このカテゴリはまだありません。</div>';
+}
+
+function upClick(t) {
+  if (t.dataset.ucat) { ucat = t.dataset.ucat; store.set('oshi.ucat', ucat); uOpen = null; renderUpcoming(); return true; }
+  if (t.dataset.umore) { uMore[t.dataset.umore] = !uMore[t.dataset.umore]; renderUpcoming(); return true; }
+  if (t.dataset.uitem) { uOpen = uOpen === t.dataset.uitem ? null : t.dataset.uitem; renderUpcoming(); return true; }
+  return false;
+}
+
 // 画面に戻った時・30秒ごとに読み直し
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { load(); renderHeader(); loadSeen(); } });
 window.addEventListener('pageshow', e => { if (e.persisted) load(); });
@@ -469,6 +595,6 @@ if (!CFG.SUPABASE_URL || !CFG.SUPABASE_ANON_KEY || /ここに/.test(CFG.SUPABASE
   $('#g-err').textContent = 'config.js に接続先（URLとpublishableキー）が設定されていません。';
 } else {
   enter();
-  if (store.get('oshi.tab') === 'trend') switchTab('trend');
+  if (['trend', 'up'].includes(store.get('oshi.tab'))) switchTab(store.get('oshi.tab'));
 }
 })();

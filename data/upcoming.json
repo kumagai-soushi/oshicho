@@ -1,0 +1,1416 @@
+{
+ "asOf": "2026-12-18",
+ "period": "2027年の期待作",
+ "sections": [
+  {
+   "id": "anime-2027winter-all",
+   "category": "anime",
+   "title": "2027冬アニメ 全作品",
+   "kind": "expect",
+   "note": "放送前の「観たい」登録数（AniList）を土台に、続編・原作人気・制作会社で補正した独断の期待度。中国配信作も含む。",
+   "asOf": "2026-12-17",
+   "source": {
+    "name": "AniList",
+    "url": "https://anilist.co/search/anime?season=WINTER&year=2027"
+   },
+   "items": [
+    {
+     "id": "anime-2027winter-mashle-sanma-taisou-shinkakusha-saishuu-shiken-h",
+     "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+     "expect": "本命",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "A-1 Pictures／マンガ原作",
+     "comment": "放送前の登録数はこの冬トップ。筋肉で魔法をねじ伏せる3期",
+     "url": "https://mashle.pw/"
+    },
+    {
+     "id": "anime-2027winter-ki-ni-natteru-hito-ga-otoko-ja-nakatta",
+     "title": "気になってる人が男じゃなかった",
+     "expect": "本命",
+     "date": "2027-01-08",
+     "dateLabel": "1/8(金)〜",
+     "meta": "CloverWorks／マンガ原作",
+     "comment": "SNS発の大人気マンガをCloverWorksが。音楽描写に期待",
+     "url": "https://kinioto-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-sakamoto-days-2nd-season",
+     "title": "SAKAMOTO DAYS 第2期",
+     "expect": "本命",
+     "date": "2027-01-19",
+     "dateLabel": "1/19(火)〜",
+     "meta": "TMS Entertainment／マンガ原作",
+     "comment": "ジャンプの殺し屋アクション続編。アクション作画が勝負",
+     "url": "https://sakamotodays.jp/"
+    },
+    {
+     "id": "anime-2027winter-the-one-piece",
+     "title": "THE ONE PIECE",
+     "expect": "本命",
+     "date": "2027-02-04",
+     "dateLabel": "2/4(木)〜",
+     "meta": "WIT STUDIO／マンガ原作",
+     "comment": "WIT STUDIOが東の海から作り直す新シリーズ。2/4から",
+     "url": "https://the-one-piece.net/"
+    },
+    {
+     "id": "anime-2027winter-histori",
+     "title": "ヒストリエ",
+     "expect": "本命",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "LIDENFILMS／マンガ原作",
+     "comment": "『寄生獣』岩明均の歴史マンガ、ついにアニメ化",
+     "url": "https://www.historie.info/"
+    },
+    {
+     "id": "anime-2027winter-shangri-la-frontier-3rd-season",
+     "title": "シャングリラ・フロンティア 3rd season",
+     "expect": "注目",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "C2C／マンガ原作",
+     "comment": "ゲーム×バトルの3期。C2Cの続投で安定感あり",
+     "url": "https://anime.shangrilafrontier.com/"
+    },
+    {
+     "id": "anime-2027winter-sekiro-no-defeat",
+     "title": "SEKIRO: NO DEFEAT",
+     "expect": "注目",
+     "date": null,
+     "dateLabel": "1月〜",
+     "meta": "Qzil.la／ゲーム原作",
+     "comment": "フロムのゲーム『SEKIRO』をアニメ化。ゲーム勢は要チェック",
+     "url": "https://sekiro-anime.jp/"
+    },
+    {
+     "id": "anime-2027winter-one-punch-man-3-part-2",
+     "title": "ワンパンマン 第3期第2クール",
+     "expect": "注目",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "J.C.STAFF／マンガ原作",
+     "comment": "3期前半の評価を巻き返せるかが見どころ",
+     "url": "https://onepunchman-anime.net/"
+    },
+    {
+     "id": "anime-2027winter-ookami-to-koushinryou-merchant-meets-the-wise-wo",
+     "title": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
+     "expect": "注目",
+     "date": "2027-01-14",
+     "dateLabel": "1/14(木)〜",
+     "meta": "Passione／ラノベ原作",
+     "comment": "リメイク版の2期。ホロとロレンスの旅の続き",
+     "url": "https://spice-and-wolf.com/"
+    },
+    {
+     "id": "anime-2027winter-marriagetoxin-2nd-season",
+     "title": "マリッジトキシン 第2期",
+     "expect": "注目",
+     "date": "2027-01-05",
+     "dateLabel": "1/5(火)〜",
+     "meta": "bones film／マンガ原作",
+     "comment": "殺し屋の婚活コメディ続編。bones filmが制作",
+     "url": "https://www.marriagetoxin-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-hirayasumi",
+     "title": "ひらやすみ",
+     "expect": "注目",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "Production +h／マンガ原作",
+     "comment": "平屋で暮らす元俳優の日常マンガ。癒し枠の筆頭",
+     "url": "https://hirayasumi-anime.jp/"
+    },
+    {
+     "id": "anime-2027winter-akane-banashi-2nd-season",
+     "title": "あかね噺 第2期",
+     "expect": "注目",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "ZEXCS／マンガ原作",
+     "comment": "落語×ジャンプの2期。高座シーンの演技に注目",
+     "url": "https://akane-banashi.com/"
+    },
+    {
+     "id": "anime-2027winter-bang-dream-mygo-ave-mujica",
+     "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+     "expect": "注目",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "NICHICALINE",
+     "comment": "MyGOとAve Mujicaの新作。バンドリ勢は外せない",
+     "url": "https://anime.bang-dream.com/mygo-avemujica/"
+    },
+    {
+     "id": "anime-2027winter-kakunaru-ue-wa",
+     "title": "描くなるうえは",
+     "expect": "ダークホース",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "ROLL2／マンガ原作",
+     "comment": "新作ながら登録数10位と健闘。化けるか",
+     "url": "https://kakunaru-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-futsutsuka-na-akujo-de-wa-gozaimasu-ga-suuguu-ch",
+     "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+     "expect": "ダークホース",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Doga Kobo／ラノベ原作",
+     "comment": "入れ替わり後宮もの2期。動画工房の続投",
+     "url": "https://futsutsuka.net/"
+    },
+    {
+     "id": "anime-2027winter-spirit-circle",
+     "title": "スピリットサークル",
+     "expect": "ダークホース",
+     "date": "2026-12-27",
+     "dateLabel": "12/27(日)〜",
+     "meta": "EOTA・NAGOMI／マンガ原作",
+     "comment": "水上悟志『惑星のさみだれ』作者の輪廻SF。12/27から",
+     "url": "https://www.spiritcircle.jp/"
+    },
+    {
+     "id": "anime-2027winter-kaze-wo-tsugumono",
+     "title": "風を継ぐもの",
+     "expect": "ダークホース",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Live2D Creative Studio・Drive／オリジナル",
+     "comment": "この冬では珍しい完全オリジナル。Live2D制作",
+     "url": "https://kaze-tsugu.com/"
+    },
+    {
+     "id": "anime-2027winter-akazukin-tabi-no-tochuu-de-shitai-to-deau",
+     "title": "赤ずきん、旅の途中で死体と出会う。",
+     "expect": "ダークホース",
+     "date": "2027-01-11",
+     "dateLabel": "1/11(月)〜",
+     "meta": "BENTEN Film",
+     "comment": "童話×本格ミステリの小説原作",
+     "url": "https://akazukin-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tens",
+     "title": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
+     "expect": "その他",
+     "date": "2027-01-13",
+     "dateLabel": "1/13(水)〜",
+     "meta": "SILVER LINK.／ラノベ原作",
+     "comment": "AniList観たい登録 6位",
+     "url": "https://ansatsu-kizoku.jp/"
+    },
+    {
+     "id": "anime-2027winter-jirai-nan-desu-ka-chihara-san",
+     "title": "地雷なんですか？地原さん",
+     "expect": "その他",
+     "date": "2027-01-08",
+     "dateLabel": "1/8(金)〜",
+     "meta": "SynergySP／マンガ原作",
+     "comment": "AniList観たい登録 12位",
+     "url": "https://chiharasan-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genj",
+     "title": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+     "expect": "その他",
+     "date": "2027-01-13",
+     "dateLabel": "1/13(水)〜",
+     "meta": "Millepensee／ラノベ原作",
+     "comment": "AniList観たい登録 13位",
+     "url": "https://www.iseleve.com/"
+    },
+    {
+     "id": "anime-2027winter-shishite-ikiru-sss-kyuu-hunter",
+     "title": "死して生きるSSS級ハンター",
+     "expect": "その他",
+     "date": "2027-01-07",
+     "dateLabel": "1/7(木)〜",
+     "meta": "STUDIO fu",
+     "comment": "AniList観たい登録 15位",
+     "url": "https://sss-revival.com/"
+    },
+    {
+     "id": "anime-2027winter-kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai",
+     "title": "黒岩メダカに私の可愛いが通じない 第2期",
+     "expect": "その他",
+     "date": "2027-01-06",
+     "dateLabel": "1/6(水)〜",
+     "meta": "SynergySP／マンガ原作",
+     "comment": "AniList観たい登録 16位",
+     "url": "https://monaxmedaka.com/"
+    },
+    {
+     "id": "anime-2027winter-himekishi-sama-no-himo",
+     "title": "姫騎士様のヒモ",
+     "expect": "その他",
+     "date": "2027-01-03",
+     "dateLabel": "1/3(日)〜",
+     "meta": "BLADE／ラノベ原作",
+     "comment": "AniList観たい登録 18位",
+     "url": "https://himehimo.jp/"
+    },
+    {
+     "id": "anime-2027winter-guimi-zhi-zhu-wu-mian-ren-pian",
+     "title": "诡秘之主 无面人篇",
+     "expect": "その他",
+     "date": null,
+     "dateLabel": "1月〜",
+     "meta": "中国／B.CMAY PICTURES",
+     "comment": "AniList観たい登録 19位",
+     "url": "https://anilist.co/anime/206874"
+    },
+    {
+     "id": "anime-2027winter-bless",
+     "title": "ブレス",
+     "expect": "その他",
+     "date": "2027-01-08",
+     "dateLabel": "1/8(金)〜",
+     "meta": "A-1 Pictures／マンガ原作",
+     "comment": "AniList観たい登録 20位",
+     "url": "https://bless-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-isekai-munchkin-hp-1-no-mama-de-saikyou-saisoku",
+     "title": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
+     "expect": "その他",
+     "date": "2027-01-08",
+     "dateLabel": "1/8(金)〜",
+     "meta": "Durandal／マンガ原作",
+     "comment": "AniList観たい登録 22位",
+     "url": "https://isekai-munchkin.com/"
+    },
+    {
+     "id": "anime-2027winter-kekkaishi-no-ichirinka",
+     "title": "結界師の一輪華",
+     "expect": "その他",
+     "date": "2027-01-06",
+     "dateLabel": "1/6(水)〜",
+     "meta": "TROYCA",
+     "comment": "AniList観たい登録 24位",
+     "url": "https://kekkaishi-ichirinka-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-isshiki-san-wa-koi-wo-shiritai",
+     "title": "一式さんは恋を知りたい。",
+     "expect": "その他",
+     "date": "2027-01-07",
+     "dateLabel": "1/7(木)〜",
+     "meta": "Sakura Create／マンガ原作",
+     "comment": "AniList観たい登録 26位",
+     "url": "https://isshikisan-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-mairimashita-iruma-kun-if-episode-of-mafia",
+     "title": "魔入りました！入間くん if Episode of 魔フィア",
+     "expect": "その他",
+     "date": "2027-01-04",
+     "dateLabel": "1/4(月)〜",
+     "meta": "Tatsunoko Production／マンガ原作",
+     "comment": "AniList観たい登録 27位",
+     "url": "https://www.nhk-character.com/chara/irumafia/"
+    },
+    {
+     "id": "anime-2027winter-murci-lago",
+     "title": "ムルシエラゴ",
+     "expect": "その他",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "Satelight・Staple Entertainment／マンガ原作",
+     "comment": "AniList観たい登録 28位",
+     "url": "https://murcielago-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-zatsuyou-fuyojutsu-shi-ga-jibun-no-saikyou-ni-ki",
+     "title": "雑用付与術師が自分の最強に気付くまで",
+     "expect": "その他",
+     "date": "2027-01-04",
+     "dateLabel": "1/4(月)〜",
+     "meta": "J.C.STAFF／ラノベ原作",
+     "comment": "AniList観たい登録 29位",
+     "url": "https://zatsuyofuyo-pr.com/"
+    },
+    {
+     "id": "anime-2027winter-majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-mote",
+     "title": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+     "expect": "その他",
+     "date": "2026-12-31",
+     "dateLabel": "12/31(木)〜",
+     "meta": "Studio Palette",
+     "comment": "AniList観たい登録 31位",
+     "url": "https://tenseielf.asmik-ace.co.jp/"
+    },
+    {
+     "id": "anime-2027winter-the-fable-2nd-season",
+     "title": "ザ・ファブル 第2期",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Tezuka Productions／マンガ原作",
+     "comment": "AniList観たい登録 32位",
+     "url": "https://www.vap.co.jp/the-fable-anime/"
+    },
+    {
+     "id": "anime-2027winter-dengeki-daisy",
+     "title": "電撃デイジー",
+     "expect": "その他",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "Studio DEEN／マンガ原作",
+     "comment": "AniList観たい登録 33位",
+     "url": "https://dengeki-daisy.com/"
+    },
+    {
+     "id": "anime-2027winter-sudachi-no-maoujou",
+     "title": "すだちの魔王城",
+     "expect": "その他",
+     "date": "2027-01-04",
+     "dateLabel": "1/4(月)〜",
+     "meta": "project No.9／マンガ原作",
+     "comment": "AniList観たい登録 34位",
+     "url": "https://www.sudachi-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-odebu-akujo-ni-tensei-shitara-naze-ka-last-boss",
+     "title": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+     "expect": "その他",
+     "date": "2027-01-01",
+     "dateLabel": "1/1(金)〜",
+     "meta": "Studio Lings／マンガ原作",
+     "comment": "AniList観たい登録 35位",
+     "url": "https://odebuakujo-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-zombie-no-afureta-sekai-de-ore-dake-ga-osowarena",
+     "title": "ゾンビのあふれた世界で俺だけが襲われない",
+     "expect": "その他",
+     "date": "2027-01-02",
+     "dateLabel": "1/2(土)〜",
+     "meta": "Acca effe・FRONTIER ENGINE／ラノベ原作",
+     "comment": "AniList観たい登録 36位",
+     "url": "https://zom-ore.com/"
+    },
+    {
+     "id": "anime-2027winter-giant-ojou-sama",
+     "title": "ジャイアントお嬢様",
+     "expect": "その他",
+     "date": "2027-01-12",
+     "dateLabel": "1/12(火)〜",
+     "meta": "Tatsunoko Production／マンガ原作",
+     "comment": "AniList観たい登録 37位",
+     "url": "https://giant-ojosama-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-kaketa-tsuki-no-mercedes",
+     "title": "欠けた月のメルセデス",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Teddy／ラノベ原作",
+     "comment": "AniList観たい登録 38位",
+     "url": "https://mercedes-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-gacha-wo-mawashite-nakama-wo-fuyasu-saikyou-no-b",
+     "title": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+     "expect": "その他",
+     "date": "2027-01-07",
+     "dateLabel": "1/7(木)〜",
+     "meta": "Zero-G・Saber Works／ラノベ原作",
+     "comment": "AniList観たい登録 39位",
+     "url": "https://gachanime.jp/"
+    },
+    {
+     "id": "anime-2027winter-doukyo-shiteiru-kensei-no-onna-shishou-ga-kawais",
+     "title": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+     "expect": "その他",
+     "date": "2027-01-04",
+     "dateLabel": "1/4(月)〜",
+     "meta": "WolfsBane・LIGHTBOX／マンガ原作",
+     "comment": "AniList観たい登録 41位",
+     "url": "https://onnashisho.deregula.com/"
+    },
+    {
+     "id": "anime-2027winter-disney-twisted-wonderland-the-animation-season-2",
+     "title": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
+     "expect": "その他",
+     "date": "2026-12-23",
+     "dateLabel": "12/23(水)〜",
+     "meta": "Yumeta Company・Graphinica／ゲーム原作",
+     "comment": "AniList観たい登録 42位",
+     "url": "https://anilist.co/anime/202282"
+    },
+    {
+     "id": "anime-2027winter-matsurika-kanriden",
+     "title": "茉莉花官吏伝",
+     "expect": "その他",
+     "date": "2027-01-05",
+     "dateLabel": "1/5(火)〜",
+     "meta": "Maho Film／ラノベ原作",
+     "comment": "AniList観たい登録 43位",
+     "url": "https://matsurika-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-isekai-tensei-soudouki",
+     "title": "異世界転生騒動記",
+     "expect": "その他",
+     "date": "2027-01-06",
+     "dateLabel": "1/6(水)〜",
+     "meta": "Studio DEEN／ラノベ原作",
+     "comment": "AniList観たい登録 44位",
+     "url": "https://www.soudouki.com/"
+    },
+    {
+     "id": "anime-2027winter-neko-to-ryuu-2nd-season",
+     "title": "猫と竜 第2期",
+     "expect": "その他",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "OLM／ラノベ原作",
+     "comment": "AniList観たい登録 45位",
+     "url": "https://nekoryuu-pr.com/"
+    },
+    {
+     "id": "anime-2027winter-boukensha-license-wo-hakudatsu-sareta-ossan-dake",
+     "title": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+     "expect": "その他",
+     "date": "2027-01-08",
+     "dateLabel": "1/8(金)〜",
+     "meta": "Studio Palette／ラノベ原作",
+     "comment": "AniList観たい登録 46位",
+     "url": "https://boukensha-license-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-shin-samurai-den-yaiba-2",
+     "title": "真•侍伝 YAIBA 第二期",
+     "expect": "その他",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "WIT STUDIO／マンガ原作",
+     "comment": "AniList観たい登録 47位",
+     "url": "https://www.yaiba-pr.com/"
+    },
+    {
+     "id": "anime-2027winter-arafou-kenja-no-isekai-seikatsu-nikki",
+     "title": "アラフォー賢者の異世界生活日記",
+     "expect": "その他",
+     "date": "2027-01-04",
+     "dateLabel": "1/4(月)〜",
+     "meta": "YANCHESTER／ラノベ原作",
+     "comment": "AniList観たい登録 48位",
+     "url": "https://arafo-kenja.com/"
+    },
+    {
+     "id": "anime-2027winter-kizuguchi-to-houtai",
+     "title": "傷口と包帯",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "J.C.STAFF／マンガ原作",
+     "comment": "AniList観たい登録 49位",
+     "url": "https://houtaidoumei.com/"
+    },
+    {
+     "id": "anime-2027winter-toratsugumi-tsugumi-project",
+     "title": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+     "expect": "その他",
+     "date": "2027-01-07",
+     "dateLabel": "1/7(木)〜",
+     "meta": "Akatsuki",
+     "comment": "AniList観たい登録 50位",
+     "url": "https://toratsugumi.jp/"
+    },
+    {
+     "id": "anime-2027winter-ore-to-yuu-nii",
+     "title": "俺と悠兄！",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Studio Hibari／マンガ原作",
+     "comment": "AniList観たい登録 51位",
+     "url": "https://oretoyunii.com/"
+    },
+    {
+     "id": "anime-2027winter-shin-no-seijo-de-aru-watashi-wa-tsuihou-saremash",
+     "title": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Tsumugi Akita Anime Lab／ラノベ原作",
+     "comment": "AniList観たい登録 52位",
+     "url": "https://www.shinnoseijo-anime.com"
+    },
+    {
+     "id": "anime-2027winter-pen-to-wappa-to-jijitsukon",
+     "title": "ペンと手錠と事実婚",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "EMT Squared／マンガ原作",
+     "comment": "AniList観たい登録 53位",
+     "url": "https://pentowappa-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-arcanadea",
+     "title": "アルカナディア",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Yokohama Animation Lab",
+     "comment": "AniList観たい登録 54位",
+     "url": "https://www.arcanadea-anime.com"
+    },
+    {
+     "id": "anime-2027winter-game-sekai-tensei-dankatsu-gamer-wa-dungeon-shuu",
+     "title": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Studio Massket／ラノベ原作",
+     "comment": "AniList観たい登録 55位",
+     "url": "https://dankatsu.com/"
+    },
+    {
+     "id": "anime-2027winter-yuukyuu-no-gusha-asley-no-kenja-no-susume",
+     "title": "悠久の愚者アズリーの、賢者のすゝめ",
+     "expect": "その他",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "Studio elle／ラノベ原作",
+     "comment": "AniList観たい登録 56位",
+     "url": "https://asley-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-hagure-idol-jigoku-hen",
+     "title": "はぐれアイドル 地獄変",
+     "expect": "その他",
+     "date": "2027-01-04",
+     "dateLabel": "1/4(月)〜",
+     "meta": "Raiose／マンガ原作",
+     "comment": "AniList観たい登録 58位",
+     "url": "https://hagureidol.deregula.com/"
+    },
+    {
+     "id": "anime-2027winter-love-live-hasunosora-jogakuin-school-idol-club",
+     "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Sublimation",
+     "comment": "AniList観たい登録 59位",
+     "url": "https://www.lovelive-anime.jp/hasunosora/2nd/"
+    },
+    {
+     "id": "anime-2027winter-mera-death-shinigami-to-boku-no-ijou-na-koi",
+     "title": "メラ×デス 死神と僕の異常な恋",
+     "expect": "その他",
+     "date": "2027-01-05",
+     "dateLabel": "1/5(火)〜",
+     "meta": "Qzil.la・studio keel",
+     "comment": "AniList観たい登録 60位",
+     "url": "https://anime.monster-strike.com/meradeath/"
+    },
+    {
+     "id": "anime-2027winter-charisma",
+     "title": "カリスマ",
+     "expect": "その他",
+     "date": "2027-01-07",
+     "dateLabel": "1/7(木)〜",
+     "meta": "PIERROT FILMS",
+     "comment": "AniList観たい登録 61位",
+     "url": "https://anime.charisma-house.com/"
+    },
+    {
+     "id": "anime-2027winter-ramen-aka-neko-sono-ni",
+     "title": "ラーメン赤猫 其の二",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "E&H Production／マンガ原作",
+     "comment": "AniList観たい登録 62位",
+     "url": "https://ramenakaneko.com/"
+    },
+    {
+     "id": "anime-2027winter-isekai-douraku-ni-akitara",
+     "title": "異世界道楽に飽きたら",
+     "expect": "その他",
+     "date": "2027-01-08",
+     "dateLabel": "1/8(金)〜",
+     "meta": "Imageworks Studio・Imagica Infos／ラノベ原作",
+     "comment": "AniList観たい登録 63位",
+     "url": "https://isekai-douraku.aniplex.co.jp/"
+    },
+    {
+     "id": "anime-2027winter-funtasic-precure",
+     "title": "ファンたじっくプリキュア！",
+     "expect": "その他",
+     "date": null,
+     "dateLabel": "2027年冬",
+     "meta": "Toei Animation／オリジナル",
+     "comment": "AniList観たい登録 64位",
+     "url": "https://www.toei-anim.co.jp/tv/funtasic_precure/"
+    },
+    {
+     "id": "anime-2027winter-nabe-ni-dangan-wo-ukenagara",
+     "title": "鍋に弾丸を受けながら",
+     "expect": "その他",
+     "date": "2027-01-06",
+     "dateLabel": "1/6(水)〜",
+     "meta": "J.C.STAFF／マンガ原作",
+     "comment": "AniList観たい登録 65位",
+     "url": "https://nabetama.asmik-ace.co.jp/"
+    },
+    {
+     "id": "anime-2027winter-huo-wang",
+     "title": "火旺",
+     "expect": "その他",
+     "date": "2026-12-05",
+     "dateLabel": "12/5(土)〜",
+     "meta": "中国／D.ROCK-ART",
+     "comment": "AniList観たい登録 66位",
+     "url": "https://anilist.co/anime/205907"
+    },
+    {
+     "id": "anime-2027winter-aoharu-once-more",
+     "title": "アオハル・ワンスモア",
+     "expect": "その他",
+     "date": null,
+     "dateLabel": "1月〜",
+     "meta": "Imageworks Studio・Imagica Infos／マンガ原作",
+     "comment": "AniList観たい登録 67位",
+     "url": "https://animationid.com/aoharuoncemore/"
+    },
+    {
+     "id": "anime-2027winter-shin-oishinbo",
+     "title": "新 美味しんぼ",
+     "expect": "その他",
+     "date": "2027-01-05",
+     "dateLabel": "1/5(火)〜",
+     "meta": "SynergySP・Vega Entertainment／マンガ原作",
+     "comment": "AniList観たい登録 68位",
+     "url": "https://shin-oishinbo-anime.com/"
+    },
+    {
+     "id": "anime-2027winter-zhen-hun-jie-5",
+     "title": "镇魂街 第五季",
+     "expect": "その他",
+     "date": "2026-12-11",
+     "dateLabel": "12/11(金)〜",
+     "meta": "中国／L² Studio／マンガ原作",
+     "comment": "AniList観たい登録 69位",
+     "url": "https://anilist.co/anime/202846"
+    },
+    {
+     "id": "anime-2027winter-cardfight-vanguard-veil-lift",
+     "title": "カードファイト!! ヴァンガード ベールリフト",
+     "expect": "その他",
+     "date": "2027-01-09",
+     "dateLabel": "1/9(土)〜",
+     "meta": "Kinema Citrus・Gift-o’-Animation・Studio JEMI",
+     "comment": "AniList観たい登録 70位",
+     "url": "https://anime.cf-vanguard.com/veillift/"
+    },
+    {
+     "id": "anime-2027winter-mob-gao-reijou-otomege-sekai-no-akuyaku-reijou-n",
+     "title": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+     "expect": "その他",
+     "date": "2027-01-07",
+     "dateLabel": "1/7(木)〜",
+     "meta": "Imagica Infos・Imageworks Studio／マンガ原作",
+     "comment": "AniList観たい登録 71位",
+     "url": "https://mobugao-reijo.aniplex.co.jp/"
+    },
+    {
+     "id": "anime-2027winter-komadori-mofmof-parade",
+     "title": "こまどり モフモフパレード",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "dwarf",
+     "comment": "AniList観たい登録 72位",
+     "url": "https://mofmofparade.bn-ent.net/"
+    },
+    {
+     "id": "anime-2027winter-diyi-xulie-2",
+     "title": "第一序列2",
+     "expect": "その他",
+     "date": "2026-12-17",
+     "dateLabel": "12/17(木)〜",
+     "meta": "中国",
+     "comment": "AniList観たい登録 73位",
+     "url": "https://anilist.co/anime/206283"
+    },
+    {
+     "id": "anime-2027winter-xing-men",
+     "title": "星门",
+     "expect": "その他",
+     "date": "2026-12-31",
+     "dateLabel": "12/31(木)〜",
+     "meta": "中国／Qiyuan Yinghua",
+     "comment": "AniList観たい登録 74位",
+     "url": "https://anilist.co/anime/168102"
+    },
+    {
+     "id": "anime-2027winter-san-ti-duan-pian-ji-ping-xing-zhi-jing",
+     "title": "三体短篇集: 平行之境",
+     "expect": "その他",
+     "date": "2026-12-23",
+     "dateLabel": "12/23(水)〜",
+     "meta": "中国／Wonder Cat Animation",
+     "comment": "AniList観たい登録 75位",
+     "url": "https://anilist.co/anime/220211"
+    },
+    {
+     "id": "anime-2027winter-pero-pero-sparkles",
+     "title": "ペロペロ★スパ～クルズ",
+     "expect": "その他",
+     "date": "2027-01-10",
+     "dateLabel": "1/10(日)〜",
+     "meta": "Usagi.Ou",
+     "comment": "AniList観たい登録 76位",
+     "url": "https://www.tv-tokyo.co.jp/anime/peroperosparkles/"
+    },
+    {
+     "id": "anime-2027winter-atashinchi-next-3",
+     "title": "あたしンちNEXT 3",
+     "expect": "その他",
+     "date": "2027-01-01",
+     "dateLabel": "1/1(金)〜",
+     "meta": "マンガ原作",
+     "comment": "AniList観たい登録 77位",
+     "url": "https://atashinchi30th-anime.shin-ei-animation.jp/"
+    }
+   ]
+  },
+  {
+   "id": "movie-anime-2027",
+   "category": "movie",
+   "title": "これから公開のアニメ映画",
+   "kind": "schedule",
+   "note": "年末〜2027年公開予定の新作（再上映は除く）。日付は複数のまとめで一致したもの。",
+   "asOf": "2026-12-17",
+   "source": {
+    "name": "アニメイトタイムズ／ciatr／アニメ感想",
+    "url": "https://www.animatetimes.com/tag/details.php?id=4105"
+   },
+   "items": [
+    {
+     "id": "movie-cat-in-the-hat",
+     "title": "キャット・イン・ザ・ハット",
+     "expect": null,
+     "date": "2026-12-25",
+     "dateLabel": "12/25(金)",
+     "meta": "海外／ドクター・スース原作",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-norman-the-snowman",
+     "title": "映画 ノーマン・ザ・スノーマン こどもたちのひとつ星",
+     "expect": null,
+     "date": "2027-01-01",
+     "dateLabel": "1/1(金)",
+     "meta": "コマ撮りアニメ",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-gundam-seed-freedom-zero",
+     "title": "機動戦士ガンダムSEED FREEDOM ZERO",
+     "expect": null,
+     "date": "2027-01-15",
+     "dateLabel": "1/15(金)",
+     "meta": "バンダイナムコフィルムワークス・松竹",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-aikatsu-stars-hoshiboshi-no-progress",
+     "title": "アイカツスターズ！ ～星々のProgress～",
+     "expect": null,
+     "date": "2027-01-22",
+     "dateLabel": "1/22(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-angry-birds-family-mission",
+     "title": "アングリーバード/大奮闘！ファミリー・ミッション",
+     "expect": null,
+     "date": "2027-01-22",
+     "dateLabel": "1/22(金)",
+     "meta": "海外",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-tamala-2030",
+     "title": "TAMALA 2030 a punk cat in dark",
+     "expect": null,
+     "date": "2027-01-22",
+     "dateLabel": "1/22(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-pole-princess-croix-du-nord",
+     "title": "ポールプリンセス!! -Croix du Nord-",
+     "expect": null,
+     "date": "2027-01-29",
+     "dateLabel": "1/29(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-nijigasaki-kanketsuhen-saishuushou",
+     "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章",
+     "expect": null,
+     "date": "2027-02-05",
+     "dateLabel": "2/5(金)",
+     "meta": "完結編",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-ghost-yoru-no-hate",
+     "title": "ghost/夜の果て",
+     "expect": null,
+     "date": "2027-02-11",
+     "dateLabel": "2/11(木)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-labour-keibu-mango-festival",
+     "title": "劇場版ラブールけいぶ 大ピンチ！ねらわれたマンゴーフェスティバル",
+     "expect": null,
+     "date": "2027-02-11",
+     "dateLabel": "2/11(木)",
+     "meta": "海外（中国）",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-medalist",
+     "title": "劇場版 メダリスト",
+     "expect": null,
+     "date": "2027-02-19",
+     "dateLabel": "2/19(金)",
+     "meta": "TVアニメの劇場版",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-cyber-formula-asurada",
+     "title": "新世紀GPXサイバーフォーミュラ ASURADA",
+     "expect": null,
+     "date": "2027-02-19",
+     "dateLabel": "2/19(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-doraemon-jouki-jikansha",
+     "title": "映画ドラえもん のび太の蒸気時間車",
+     "expect": null,
+     "date": "2027-03-05",
+     "dateLabel": "3/5(金)",
+     "meta": "東宝",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-patlabor-ezy-file-3",
+     "title": "機動警察パトレイバー EZY File 3",
+     "expect": null,
+     "date": "2027-03-05",
+     "dateLabel": "3/5(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-mizu-no-miyako-no-nero",
+     "title": "水の都のネロ",
+     "expect": null,
+     "date": "2027-03-19",
+     "dateLabel": "3/19(金)",
+     "meta": "ディズニー＆ピクサー",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-golden-kamuy-bousou-ressha",
+     "title": "ゴールデンカムイ 劇場先行版「暴走列車編」",
+     "expect": null,
+     "date": "2027-03-26",
+     "dateLabel": "3/26(金)",
+     "meta": "TV最終章の先行上映",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-date-a-live-f-last-date",
+     "title": "デート・ア・ライブF Last Date",
+     "expect": null,
+     "date": "2027-03-26",
+     "dateLabel": "3/26(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-conan-futari-no-meitantei",
+     "title": "名探偵コナン ふたりの名探偵",
+     "expect": null,
+     "date": "2027-04-16",
+     "dateLabel": "4/16(金)",
+     "meta": "東宝",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-girls-band-cry-the-movie",
+     "title": "ガールズバンドクライ THE MOVIE",
+     "expect": null,
+     "date": "2027-05-21",
+     "dateLabel": "5/21(金)",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-cocomelon-the-movie",
+     "title": "ココメロン ザ・ムービー",
+     "expect": null,
+     "date": "2027-05-28",
+     "dateLabel": "5/28(金)",
+     "meta": "海外",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-spider-verse-beyond",
+     "title": "スパイダーマン：ビヨンド・ザ・スパイダーバース",
+     "expect": null,
+     "date": "2027-06-18",
+     "dateLabel": "6/18(金)",
+     "meta": "ソニー・ピクチャーズ／日米同時",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-kage-no-jitsuryokusha-zankyou",
+     "title": "劇場版 陰の実力者になりたくて！ 残響編",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年5月",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-one-piece-film-god-valley",
+     "title": "ONE PIECE FILM GOD VALLEY",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年夏",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-shinchan-2027",
+     "title": "映画クレヨンしんちゃん（2027年新作）",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年夏",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-bluey",
+     "title": "映画 ブルーイ",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年夏",
+     "meta": "海外",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-spy-family-2",
+     "title": "劇場版 SPY×FAMILY 第2弾",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-haikyu-vs-chiisana-kyojin",
+     "title": "劇場版ハイキュー!! VS 小さな巨人",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "Production I.G",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-kaiju-8-kanketsuhen",
+     "title": "劇場版 怪獣８号（完結編）",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "Production I.G",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-bocchi-the-rock-hoshi-no-ashiato",
+     "title": "映画ぼっち・ざ・ろっく！ 星のあしあと",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-umi-ga-hashiru-endroll",
+     "title": "海が走るエンドロール",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-code-geass-hoshioi-no-aspal",
+     "title": "コードギアス 星追いのアスパル",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-votoms-hexe-2",
+     "title": "装甲騎兵ボトムズ 灰色の魔女（第2作）",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-pokemon-wildcard",
+     "title": "ポケモン：ワイルドカード",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-ice-age-6",
+     "title": "アイス・エイジ：ぐつぐつロストワールド",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "海外",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-frozen-3",
+     "title": "アナと雪の女王3（仮題）",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "ディズニー／米国 2027-11-24",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "anime-2027spring-picks",
+   "category": "anime",
+   "title": "2027春アニメ 注目作",
+   "kind": "list",
+   "note": "4月開始が発表済みの作品から、ciatrの注目度順に10本。",
+   "asOf": "2026-12-17",
+   "source": {
+    "name": "ciatr",
+    "url": "https://ciatr.jp/topics/340477"
+   },
+   "items": [
+    {
+     "id": "anime-2027spring-kusuriya-no-hitorigoto-3-cour2",
+     "title": "薬屋のひとりごと 第3期 第2クール",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "OLM／続編",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "anime-2027spring-kagurabachi",
+     "title": "カグラバチ",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "Cypic／新作",
+     "comment": "",
+     "url": "https://anime.kagurabachi.jp/"
+    },
+    {
+     "id": "anime-2027spring-tensura-clayman-revenge",
+     "title": "転生したらスライムだった件 クレイマンREVENGE",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "エイトビット／スピンオフ",
+     "comment": "",
+     "url": "https://www.ten-sura.com/"
+    },
+    {
+     "id": "anime-2027spring-boku-no-kokoro-no-yabai-yatsu-3",
+     "title": "僕の心のヤバイやつ 第3期",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "シンエイ動画／続編",
+     "comment": "",
+     "url": "https://bokuyaba-anime.com/"
+    },
+    {
+     "id": "anime-2027spring-yuru-camp-season-4",
+     "title": "ゆるキャン△ SEASON４",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "フリュー・ピクチャーズ／続編",
+     "comment": "",
+     "url": "https://yurucamp.jp/fourth/"
+    },
+    {
+     "id": "anime-2027spring-skip-to-loafer-2",
+     "title": "スキップとローファー 2nd season",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "P.A.WORKS／続編",
+     "comment": "",
+     "url": "https://skip-and-loafer.com/"
+    },
+    {
+     "id": "anime-2027spring-gundam-rg-xarx-zero",
+     "title": "機動戦士ガンダムRG XARX-ZERO",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "SOLA ANIMATION／新作",
+     "comment": "",
+     "url": "https://www.gundam-official.com/titles/rg-project/xarx-zero/"
+    },
+    {
+     "id": "anime-2027spring-lona",
+     "title": "LONA",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年春",
+     "meta": "WIT STUDIO／オリジナル（脚本 野木亜紀子）",
+     "comment": "",
+     "url": "https://lona-animation.com/"
+    },
+    {
+     "id": "anime-2027spring-biblia-koshodou",
+     "title": "ビブリア古書堂の事件手帖",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "CloverWorks／小説原作",
+     "comment": "",
+     "url": "https://biblia-anime.com/"
+    },
+    {
+     "id": "anime-2027spring-unmei-no-makimodoshi",
+     "title": "運命の巻戻士",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年4月",
+     "meta": "ボンズフィルム／新作",
+     "comment": "",
+     "url": "https://makimodosi.com/"
+    }
+   ]
+  },
+  {
+   "id": "movie-live-2027",
+   "category": "movie",
+   "title": "2027年 実写映画の期待作",
+   "kind": "schedule",
+   "note": "日本公開日が決まっている大作・話題作から6本。",
+   "asOf": "2026-12-14",
+   "source": {
+    "name": "ciatr",
+    "url": "https://ciatr.jp/topics/340571"
+   },
+   "items": [
+    {
+     "id": "movie-tora-ni-tsubasa",
+     "title": "劇場版 虎に翼",
+     "expect": null,
+     "date": "2027-01-15",
+     "dateLabel": "1/15(金)",
+     "meta": "東宝／朝ドラの劇場版",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-kaiji-jinsei-revenge-game",
+     "title": "カイジ 人生リベンジゲーム",
+     "expect": null,
+     "date": "2027-01-29",
+     "dateLabel": "1/29(金)",
+     "meta": "東宝",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-satsujin-no-mon",
+     "title": "殺人の門",
+     "expect": null,
+     "date": "2027-02-19",
+     "dateLabel": "2/19(金)",
+     "meta": "東宝・KADOKAWA／東野圭吾原作",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-godzilla-x-kong-supernova",
+     "title": "ゴジラxコング スーパーノヴァ",
+     "expect": null,
+     "date": "2027-03-26",
+     "dateLabel": "3/26(金)",
+     "meta": "東宝／日米同時",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-zelda-live-action",
+     "title": "ゼルダの伝説",
+     "expect": null,
+     "date": "2027-04-30",
+     "dateLabel": "4/30(金)",
+     "meta": "ソニー・ピクチャーズ／実写／全世界同時",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "movie-star-wars-starfighter",
+     "title": "スター・ウォーズ/スターファイター",
+     "expect": null,
+     "date": "2027-05-28",
+     "dateLabel": "5/28(金)",
+     "meta": "ウォルト・ディズニー・ジャパン",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "game-2027-picks",
+   "category": "game",
+   "title": "2027年 発売予定の注目ゲーム",
+   "kind": "schedule",
+   "note": "大作として挙げられているもの。発売日は延期されることがある。",
+   "asOf": "2026-12-13",
+   "source": {
+    "name": "g-scores",
+    "url": "https://g-scores.com/column/big-games-2027/"
+   },
+   "items": [
+    {
+     "id": "game-persona-4-revival",
+     "title": "ペルソナ4 リバイバル",
+     "expect": null,
+     "date": "2027-02-18",
+     "dateLabel": "2/18(木)",
+     "meta": "PS5・Xbox・PC（Switch 2版は5/20）",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-fable",
+     "title": "Fable",
+     "expect": null,
+     "date": "2027-02-24",
+     "dateLabel": "2/24(水)",
+     "meta": "PS5・Xbox・PC",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-ff7-revelation",
+     "title": "ファイナルファンタジーVII リベレーション",
+     "expect": null,
+     "date": "2027-04-08",
+     "dateLabel": "4/8(木)",
+     "meta": "PS5・Switch 2・Xbox・PC",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-god-of-war-laufey",
+     "title": "ゴッド・オブ・ウォー ラウフェイ",
+     "expect": null,
+     "date": "2027-05-20",
+     "dateLabel": "5/20(木)",
+     "meta": "PS5（2/16から延期）",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-pokemon-wind-wave",
+     "title": "ポケットモンスター ウインド・ウェーブ",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年",
+     "meta": "Switch 2",
+     "comment": "",
+     "url": ""
+    },
+    {
+     "id": "game-kingdom-hearts-4",
+     "title": "KINGDOM HEARTS IV",
+     "expect": null,
+     "date": null,
+     "dateLabel": "2027年後半",
+     "meta": "PS5・Switch 2・Xbox・PC",
+     "comment": "",
+     "url": ""
+    }
+   ]
+  }
+ ]
+}

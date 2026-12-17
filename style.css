@@ -125,3 +125,12 @@ textarea{min-height:84px;resize:vertical}
 .seen{flex:none;min-height:36px}
 .seen.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .tchip:focus-visible,.rbody:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* ---- 期待の新作タブ：ティア表を流用。本命 朱／注目 橙／ダークホース 紫／その他 灰 ---- */
+.ulab{width:62px;font-size:15px;line-height:1.2;text-align:center}
+.e-1{background:#e0352b;color:#fff}.e-2{background:#f08a24}.e-3{background:#6b3fa0;color:#fff}.e-4{background:#b9bec9}
+.tchip.more{background:none;border-style:dashed;color:var(--mut)}
+.udate{flex:none;min-width:5.6em;font-weight:700;color:var(--red);font-size:14px}
+.umonth{font:400 15px "Dela Gothic One";margin:14px 0 4px;color:var(--ink)}
+.cd{flex:none;font-size:13px;font-weight:700;color:var(--mut);padding:2px 0}
+.cd.near{color:var(--red)}

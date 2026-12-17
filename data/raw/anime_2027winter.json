@@ -148,7 +148,7 @@
    },
    "countryOfOrigin": "JP",
    "format": "TV",
-   "episodes": null,
+   "episodes": 12,
    "status": "NOT_YET_RELEASED",
    "meanScore": null,
    "averageScore": null,
@@ -2027,7 +2027,7 @@
    "title": {
     "native": "欠けた月のメルセデス",
     "romaji": "Kaketa Tsuki no Mercedes",
-    "english": null
+    "english": "Mercedes and the Waning Moon"
    },
    "countryOfOrigin": "JP",
    "format": "TV",
@@ -2067,6 +2067,11 @@
      "site": "Twitter",
      "url": "https://x.com/mercedes_anime",
      "type": "SOCIAL"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://crunchyroll.com",
+     "type": "STREAMING"
     }
    ]
   },
